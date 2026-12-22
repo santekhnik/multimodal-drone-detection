@@ -1,0 +1,7 @@
+{
+ "fuzzy static": 0.7281,
+ "fuzzy with state": 0.822,
+ "fuzzy with state EMA 0.5": 0.8409,
+ "average": 0.8355,
+ "average EMA 0.5": 0.8604
+}

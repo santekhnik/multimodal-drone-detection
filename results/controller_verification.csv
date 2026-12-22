@@ -1,0 +1,10 @@
+scenario,y_crisp_per_cycle,first_cycle_above_lambda_plus_0.01
+"both high, cold start",0.833 0.833 0.833 0.833,1
+"audio only high (video unavailable), cold start",0.5 0.833 0.819 0.817 0.817,2
+"video only high (audio unavailable), cold start",0.5 0.833 0.819 0.817 0.817,2
+"audio only medium (0.6), cold start",0.5 0.5 0.5 0.5 0.5,none
+tracking both -> camera lost,0.833 0.833 0.833 0.819 0.817 0.817 0.817,1
+tracking both -> mic lost,0.833 0.833 0.833 0.819 0.817 0.817 0.817,1
+tracking -> drone gone (both 0),0.833 0.833 0.833 0.181 0.183 0.183 0.183,1
+"audio high, video present but 0 (old behaviour)",0.167 0.389 0.488 0.5 0.5,none
+single audio glitch then silence,0.5 0.167 0.181 0.183,none

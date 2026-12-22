@@ -1,0 +1,27 @@
+{
+ "audio raw": {
+  "brier": 0.2171,
+  "ECE": 0.1531,
+  "AUC": 0.7701
+ },
+ "audio isotonic (deployed)": {
+  "brier": 0.2276,
+  "ECE": 0.1763,
+  "AUC": 0.7677
+ },
+ "audio isotonic refit LOSO": {
+  "brier": 0.2811,
+  "ECE": 0.2992,
+  "AUC": 0.5292
+ },
+ "video raw max-conf": {
+  "brier": 0.2505,
+  "ECE": 0.252,
+  "AUC": 0.7706
+ },
+ "video isotonic LOSO": {
+  "brier": 0.2833,
+  "ECE": 0.249,
+  "AUC": 0.5577
+ }
+}

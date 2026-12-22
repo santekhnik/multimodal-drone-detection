@@ -1,0 +1,26 @@
+{
+ "video": {
+  "1-2meters": 0.619,
+  "2-3meters": 0.3498,
+  "3-5meters": 0.3245,
+  "no_drone": 0.0922
+ },
+ "audio": {
+  "1-2meters": 0.75,
+  "2-3meters": 0.5856,
+  "3-5meters": 0.5245,
+  "no_drone": 0.1955
+ },
+ "fused": {
+  "1-2meters": 0.6389,
+  "2-3meters": 0.4373,
+  "3-5meters": 0.3245,
+  "no_drone": 0.0747
+ },
+ "video box>0": {
+  "1-2meters": 0.8373,
+  "2-3meters": 0.7148,
+  "3-5meters": 0.5774,
+  "no_drone": 0.2354
+ }
+}

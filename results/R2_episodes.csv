@@ -1,0 +1,1681 @@
+method,ep,session,detected,cycles_to_alarm,in35,frac,FA_before,FA_frac,clear
+Fuzzy state,0,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,1
+Fuzzy state,1,2025-11-23 13_43,True,6.0,True,0.36666666666666664,False,0.0,0
+Fuzzy state,2,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Fuzzy state,3,2025-11-23 13_43,True,1.0,True,0.5,True,0.06666666666666667,0
+Fuzzy state,4,2025-11-17 00_00,True,3.0,True,0.9333333333333333,True,0.06666666666666667,0
+Fuzzy state,5,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.5333333333333333,5
+Fuzzy state,6,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Fuzzy state,7,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.13333333333333333,2
+Fuzzy state,8,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,9,2025-11-23 13_43,True,21.0,False,0.26666666666666666,True,0.13333333333333333,9
+Fuzzy state,10,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,11,2025-11-23 13_43,True,11.0,False,0.5666666666666667,False,0.0,0
+Fuzzy state,12,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,13,2025-11-23 13_43,True,7.0,True,0.5,False,0.0,1
+Fuzzy state,14,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Fuzzy state,15,2025-11-23 13_43,True,3.0,True,0.4666666666666667,True,0.13333333333333333,0
+Fuzzy state,16,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Fuzzy state,17,2025-11-23 13_43,True,1.0,True,0.4,True,1.0,1
+Fuzzy state,18,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,19,2025-11-23 13_43,True,4.0,True,0.7,True,0.8,0
+Fuzzy state,20,2025-11-17 00_00,True,1.0,True,0.9,False,0.0,0
+Fuzzy state,21,2025-11-23 13_43,True,7.0,True,0.26666666666666666,False,0.0,1
+Fuzzy state,22,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,23,2025-11-23 13_43,True,15.0,False,0.5333333333333333,False,0.0,0
+Fuzzy state,24,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,0
+Fuzzy state,25,2025-11-23 13_43,True,2.0,True,0.6666666666666666,False,0.0,0
+Fuzzy state,26,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,27,2025-11-23 13_43,True,1.0,True,0.3,False,0.0,1
+Fuzzy state,28,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,29,2025-11-23 13_43,True,11.0,False,0.4666666666666667,True,0.13333333333333333,0
+Fuzzy state,30,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Fuzzy state,31,2025-11-23 13_43,True,8.0,True,0.5333333333333333,True,0.06666666666666667,0
+Fuzzy state,32,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,33,2025-11-23 13_43,True,5.0,True,0.5666666666666667,False,0.0,0
+Fuzzy state,34,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,35,2025-11-23 13_43,True,5.0,True,0.5333333333333333,True,0.8666666666666667,0
+Fuzzy state,36,2025-11-17 00_00,True,4.0,True,0.9,True,0.06666666666666667,1
+Fuzzy state,37,2025-11-23 13_43,True,2.0,True,0.7333333333333333,True,0.26666666666666666,0
+Fuzzy state,38,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,1
+Fuzzy state,39,2025-11-23 13_43,True,12.0,False,0.43333333333333335,True,0.13333333333333333,5
+Fuzzy state,40,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,1
+Fuzzy state,41,2025-11-23 13_43,True,4.0,True,0.6333333333333333,True,0.06666666666666667,15
+Fuzzy state,42,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,43,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.13333333333333333,0
+Fuzzy state,44,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,45,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,2
+Fuzzy state,46,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Fuzzy state,47,2025-11-23 13_43,True,8.0,True,0.36666666666666664,False,0.0,7
+Fuzzy state,48,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,0
+Fuzzy state,49,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.13333333333333333,0
+Fuzzy state,50,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,51,2025-11-23 13_43,True,1.0,True,0.06666666666666667,False,0.0,0
+Fuzzy state,52,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Fuzzy state,53,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.8,1
+Fuzzy state,54,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Fuzzy state,55,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.4,0
+Fuzzy state,56,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Fuzzy state,57,2025-11-23 13_43,True,9.0,True,0.36666666666666664,False,0.0,0
+Fuzzy state,58,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,59,2025-11-23 13_43,True,21.0,False,0.2,False,0.0,15
+Fuzzy state,60,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Fuzzy state,61,2025-11-23 13_43,True,10.0,True,0.5,True,0.6666666666666666,0
+Fuzzy state,62,2025-11-17 00_00,True,4.0,True,0.8,False,0.0,0
+Fuzzy state,63,2025-11-23 13_43,True,21.0,False,0.2,True,0.7333333333333333,0
+Fuzzy state,64,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,65,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.8,2
+Fuzzy state,66,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,67,2025-11-23 13_43,True,11.0,False,0.4666666666666667,False,0.0,4
+Fuzzy state,68,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,69,2025-11-23 13_43,True,8.0,True,0.4,True,0.9333333333333333,0
+Fuzzy state,70,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,71,2025-11-23 13_43,True,6.0,True,0.5,False,0.0,0
+Fuzzy state,72,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Fuzzy state,73,2025-11-23 13_43,True,24.0,False,0.06666666666666667,False,0.0,0
+Fuzzy state,74,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Fuzzy state,75,2025-11-23 13_43,True,6.0,True,0.5,True,0.13333333333333333,1
+Fuzzy state,76,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,77,2025-11-23 13_43,True,1.0,True,0.3,True,0.13333333333333333,0
+Fuzzy state,78,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,79,2025-11-23 13_43,True,2.0,True,0.6666666666666666,True,0.4666666666666667,0
+Fuzzy state,80,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,81,2025-11-23 13_43,True,7.0,True,0.4666666666666667,True,0.13333333333333333,0
+Fuzzy state,82,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,83,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.6,8
+Fuzzy state,84,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Fuzzy state,85,2025-11-23 13_43,True,4.0,True,0.4,True,0.8,0
+Fuzzy state,86,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,87,2025-11-23 13_43,True,1.0,True,0.8,True,0.4666666666666667,0
+Fuzzy state,88,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,89,2025-11-23 13_43,True,1.0,True,0.6666666666666666,False,0.0,0
+Fuzzy state,90,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,91,2025-11-23 13_43,True,4.0,True,0.5666666666666667,False,0.0,0
+Fuzzy state,92,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,93,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.06666666666666667,0
+Fuzzy state,94,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,95,2025-11-23 13_43,True,5.0,True,0.36666666666666664,True,0.06666666666666667,0
+Fuzzy state,96,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Fuzzy state,97,2025-11-23 13_43,True,25.0,False,0.13333333333333333,False,0.0,0
+Fuzzy state,98,2025-11-17 00_00,True,3.0,True,0.9333333333333333,True,0.06666666666666667,0
+Fuzzy state,99,2025-11-23 13_43,True,1.0,True,0.7,True,0.8,0
+Fuzzy state,100,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Fuzzy state,101,2025-11-23 13_43,True,3.0,True,0.4666666666666667,False,0.0,0
+Fuzzy state,102,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,103,2025-11-23 13_43,True,3.0,True,0.5666666666666667,True,0.5333333333333333,0
+Fuzzy state,104,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,0
+Fuzzy state,105,2025-11-23 13_43,True,25.0,False,0.06666666666666667,False,0.0,0
+Fuzzy state,106,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,2
+Fuzzy state,107,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,0
+Fuzzy state,108,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,109,2025-11-23 13_43,True,11.0,False,0.5,False,0.0,11
+Fuzzy state,110,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,0
+Fuzzy state,111,2025-11-23 13_43,True,1.0,True,0.5666666666666667,True,0.06666666666666667,0
+Fuzzy state,112,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,113,2025-11-23 13_43,True,5.0,True,0.3,True,0.06666666666666667,0
+Fuzzy state,114,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,115,2025-11-23 13_43,True,8.0,True,0.26666666666666666,True,0.13333333333333333,0
+Fuzzy state,116,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Fuzzy state,117,2025-11-23 13_43,True,8.0,True,0.5333333333333333,False,0.0,0
+Fuzzy state,118,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Fuzzy state,119,2025-11-23 13_43,True,1.0,True,0.5,True,0.5333333333333333,0
+Average fixed 0.5 state,0,2025-11-17 00_00,True,1.0,True,0.8,True,0.06666666666666667,0
+Average fixed 0.5 state,1,2025-11-23 13_43,True,6.0,True,0.3,False,0.0,0
+Average fixed 0.5 state,2,2025-11-17 00_00,True,3.0,True,0.7,True,0.06666666666666667,0
+Average fixed 0.5 state,3,2025-11-23 13_43,True,3.0,True,0.36666666666666664,True,0.06666666666666667,0
+Average fixed 0.5 state,4,2025-11-17 00_00,True,3.0,True,0.7333333333333333,False,0.0,0
+Average fixed 0.5 state,5,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.4666666666666667,4
+Average fixed 0.5 state,6,2025-11-17 00_00,True,2.0,True,0.8333333333333334,True,0.06666666666666667,0
+Average fixed 0.5 state,7,2025-11-23 13_43,True,3.0,True,0.16666666666666666,True,0.2,0
+Average fixed 0.5 state,8,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Average fixed 0.5 state,9,2025-11-23 13_43,True,21.0,False,0.26666666666666666,False,0.0,5
+Average fixed 0.5 state,10,2025-11-17 00_00,True,1.0,True,0.6666666666666666,False,0.0,0
+Average fixed 0.5 state,11,2025-11-23 13_43,True,12.0,False,0.5,False,0.0,0
+Average fixed 0.5 state,12,2025-11-17 00_00,True,1.0,True,0.9,False,0.0,0
+Average fixed 0.5 state,13,2025-11-23 13_43,True,7.0,True,0.36666666666666664,False,0.0,0
+Average fixed 0.5 state,14,2025-11-17 00_00,True,2.0,True,0.9,True,0.06666666666666667,0
+Average fixed 0.5 state,15,2025-11-23 13_43,True,3.0,True,0.4666666666666667,True,0.2,0
+Average fixed 0.5 state,16,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,0
+Average fixed 0.5 state,17,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.6666666666666666,0
+Average fixed 0.5 state,18,2025-11-17 00_00,True,1.0,True,0.7666666666666667,False,0.0,0
+Average fixed 0.5 state,19,2025-11-23 13_43,True,4.0,True,0.6,True,0.4,0
+Average fixed 0.5 state,20,2025-11-17 00_00,True,1.0,True,0.5666666666666667,False,0.0,0
+Average fixed 0.5 state,21,2025-11-23 13_43,True,7.0,True,0.23333333333333334,False,0.0,0
+Average fixed 0.5 state,22,2025-11-17 00_00,True,1.0,True,0.7333333333333333,True,0.06666666666666667,0
+Average fixed 0.5 state,23,2025-11-23 13_43,True,16.0,False,0.43333333333333335,False,0.0,0
+Average fixed 0.5 state,24,2025-11-17 00_00,True,4.0,True,0.6,True,0.06666666666666667,0
+Average fixed 0.5 state,25,2025-11-23 13_43,True,2.0,True,0.6333333333333333,False,0.0,0
+Average fixed 0.5 state,26,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Average fixed 0.5 state,27,2025-11-23 13_43,True,1.0,True,0.23333333333333334,False,0.0,0
+Average fixed 0.5 state,28,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Average fixed 0.5 state,29,2025-11-23 13_43,True,11.0,False,0.3333333333333333,False,0.0,0
+Average fixed 0.5 state,30,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.06666666666666667,0
+Average fixed 0.5 state,31,2025-11-23 13_43,True,8.0,True,0.5,True,0.06666666666666667,0
+Average fixed 0.5 state,32,2025-11-17 00_00,True,1.0,True,0.7666666666666667,False,0.0,0
+Average fixed 0.5 state,33,2025-11-23 13_43,True,5.0,True,0.43333333333333335,False,0.0,0
+Average fixed 0.5 state,34,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Average fixed 0.5 state,35,2025-11-23 13_43,True,5.0,True,0.5,True,0.7333333333333333,0
+Average fixed 0.5 state,36,2025-11-17 00_00,True,4.0,True,0.6333333333333333,False,0.0,0
+Average fixed 0.5 state,37,2025-11-23 13_43,True,2.0,True,0.5666666666666667,True,0.13333333333333333,0
+Average fixed 0.5 state,38,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.06666666666666667,0
+Average fixed 0.5 state,39,2025-11-23 13_43,True,11.0,False,0.4,True,0.06666666666666667,1
+Average fixed 0.5 state,40,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.06666666666666667,0
+Average fixed 0.5 state,41,2025-11-23 13_43,True,4.0,True,0.5333333333333333,False,0.0,2
+Average fixed 0.5 state,42,2025-11-17 00_00,True,1.0,True,0.9,False,0.0,0
+Average fixed 0.5 state,43,2025-11-23 13_43,True,1.0,True,0.23333333333333334,True,0.2,0
+Average fixed 0.5 state,44,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Average fixed 0.5 state,45,2025-11-23 13_43,True,21.0,False,0.3,False,0.0,0
+Average fixed 0.5 state,46,2025-11-17 00_00,True,2.0,True,0.8,False,0.0,0
+Average fixed 0.5 state,47,2025-11-23 13_43,True,8.0,True,0.3333333333333333,False,0.0,0
+Average fixed 0.5 state,48,2025-11-17 00_00,True,1.0,True,0.6,False,0.0,0
+Average fixed 0.5 state,49,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.2,0
+Average fixed 0.5 state,50,2025-11-17 00_00,True,1.0,True,0.7666666666666667,False,0.0,0
+Average fixed 0.5 state,51,2025-11-23 13_43,True,1.0,True,0.06666666666666667,False,0.0,0
+Average fixed 0.5 state,52,2025-11-17 00_00,True,3.0,True,0.7333333333333333,True,0.06666666666666667,0
+Average fixed 0.5 state,53,2025-11-23 13_43,True,21.0,False,0.26666666666666666,True,0.5333333333333333,0
+Average fixed 0.5 state,54,2025-11-17 00_00,True,2.0,True,0.7333333333333333,False,0.0,0
+Average fixed 0.5 state,55,2025-11-23 13_43,True,1.0,True,0.4666666666666667,True,0.26666666666666666,0
+Average fixed 0.5 state,56,2025-11-17 00_00,True,2.0,True,0.7666666666666667,True,0.06666666666666667,0
+Average fixed 0.5 state,57,2025-11-23 13_43,True,9.0,True,0.36666666666666664,False,0.0,0
+Average fixed 0.5 state,58,2025-11-17 00_00,True,1.0,True,0.7,False,0.0,0
+Average fixed 0.5 state,59,2025-11-23 13_43,True,21.0,False,0.2,False,0.0,2
+Average fixed 0.5 state,60,2025-11-17 00_00,True,3.0,True,0.6666666666666666,True,0.06666666666666667,0
+Average fixed 0.5 state,61,2025-11-23 13_43,True,10.0,True,0.3333333333333333,True,0.4,0
+Average fixed 0.5 state,62,2025-11-17 00_00,True,4.0,True,0.5333333333333333,True,0.06666666666666667,0
+Average fixed 0.5 state,63,2025-11-23 13_43,True,21.0,False,0.2,True,0.6666666666666666,0
+Average fixed 0.5 state,64,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Average fixed 0.5 state,65,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.4,0
+Average fixed 0.5 state,66,2025-11-17 00_00,True,1.0,True,0.6666666666666666,False,0.0,0
+Average fixed 0.5 state,67,2025-11-23 13_43,True,11.0,False,0.43333333333333335,False,0.0,2
+Average fixed 0.5 state,68,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.06666666666666667,0
+Average fixed 0.5 state,69,2025-11-23 13_43,True,8.0,True,0.26666666666666666,True,0.6666666666666666,0
+Average fixed 0.5 state,70,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Average fixed 0.5 state,71,2025-11-23 13_43,True,6.0,True,0.3333333333333333,False,0.0,1
+Average fixed 0.5 state,72,2025-11-17 00_00,True,3.0,True,0.6666666666666666,False,0.0,0
+Average fixed 0.5 state,73,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average fixed 0.5 state,74,2025-11-17 00_00,True,1.0,True,0.6,False,0.0,0
+Average fixed 0.5 state,75,2025-11-23 13_43,True,6.0,True,0.5,True,0.2,1
+Average fixed 0.5 state,76,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.06666666666666667,0
+Average fixed 0.5 state,77,2025-11-23 13_43,True,1.0,True,0.2,False,0.0,0
+Average fixed 0.5 state,78,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Average fixed 0.5 state,79,2025-11-23 13_43,True,2.0,True,0.5333333333333333,True,0.4666666666666667,0
+Average fixed 0.5 state,80,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Average fixed 0.5 state,81,2025-11-23 13_43,True,1.0,True,0.5,True,0.2,0
+Average fixed 0.5 state,82,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Average fixed 0.5 state,83,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.26666666666666666,4
+Average fixed 0.5 state,84,2025-11-17 00_00,True,3.0,True,0.7333333333333333,False,0.0,0
+Average fixed 0.5 state,85,2025-11-23 13_43,True,4.0,True,0.3333333333333333,True,0.4,0
+Average fixed 0.5 state,86,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Average fixed 0.5 state,87,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.4,0
+Average fixed 0.5 state,88,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Average fixed 0.5 state,89,2025-11-23 13_43,True,1.0,True,0.5,False,0.0,0
+Average fixed 0.5 state,90,2025-11-17 00_00,True,1.0,True,0.8,True,0.06666666666666667,0
+Average fixed 0.5 state,91,2025-11-23 13_43,True,4.0,True,0.5,True,0.06666666666666667,0
+Average fixed 0.5 state,92,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Average fixed 0.5 state,93,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.13333333333333333,0
+Average fixed 0.5 state,94,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Average fixed 0.5 state,95,2025-11-23 13_43,True,5.0,True,0.36666666666666664,True,0.06666666666666667,0
+Average fixed 0.5 state,96,2025-11-17 00_00,True,2.0,True,0.8666666666666667,False,0.0,1
+Average fixed 0.5 state,97,2025-11-23 13_43,True,25.0,False,0.1,False,0.0,0
+Average fixed 0.5 state,98,2025-11-17 00_00,True,3.0,True,0.7666666666666667,False,0.0,0
+Average fixed 0.5 state,99,2025-11-23 13_43,True,1.0,True,0.6,True,0.4,0
+Average fixed 0.5 state,100,2025-11-17 00_00,True,1.0,True,0.7666666666666667,False,0.0,0
+Average fixed 0.5 state,101,2025-11-23 13_43,True,3.0,True,0.36666666666666664,False,0.0,0
+Average fixed 0.5 state,102,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Average fixed 0.5 state,103,2025-11-23 13_43,True,3.0,True,0.5666666666666667,True,0.26666666666666666,0
+Average fixed 0.5 state,104,2025-11-17 00_00,True,4.0,True,0.6666666666666666,True,0.06666666666666667,0
+Average fixed 0.5 state,105,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average fixed 0.5 state,106,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,1
+Average fixed 0.5 state,107,2025-11-23 13_43,True,21.0,False,0.3,False,0.0,0
+Average fixed 0.5 state,108,2025-11-17 00_00,True,1.0,True,0.7,True,0.06666666666666667,0
+Average fixed 0.5 state,109,2025-11-23 13_43,True,11.0,False,0.4,False,0.0,10
+Average fixed 0.5 state,110,2025-11-17 00_00,True,2.0,True,0.6333333333333333,False,0.0,0
+Average fixed 0.5 state,111,2025-11-23 13_43,True,1.0,True,0.36666666666666664,False,0.0,0
+Average fixed 0.5 state,112,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Average fixed 0.5 state,113,2025-11-23 13_43,True,5.0,True,0.23333333333333334,True,0.13333333333333333,0
+Average fixed 0.5 state,114,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Average fixed 0.5 state,115,2025-11-23 13_43,True,8.0,True,0.26666666666666666,True,0.13333333333333333,0
+Average fixed 0.5 state,116,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.06666666666666667,0
+Average fixed 0.5 state,117,2025-11-23 13_43,True,8.0,True,0.4,False,0.0,0
+Average fixed 0.5 state,118,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Average fixed 0.5 state,119,2025-11-23 13_43,True,3.0,True,0.43333333333333335,True,0.5333333333333333,0
+Average (w=0.5) state,0,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,1,2025-11-23 13_43,True,6.0,True,0.3,False,0.0,0
+Average (w=0.5) state,2,2025-11-17 00_00,True,1.0,True,0.9333333333333333,True,0.06666666666666667,0
+Average (w=0.5) state,3,2025-11-23 13_43,True,3.0,True,0.36666666666666664,True,0.06666666666666667,0
+Average (w=0.5) state,4,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,5,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.4666666666666667,4
+Average (w=0.5) state,6,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,7,2025-11-23 13_43,True,3.0,True,0.16666666666666666,True,0.2,0
+Average (w=0.5) state,8,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,9,2025-11-23 13_43,True,21.0,False,0.26666666666666666,False,0.0,5
+Average (w=0.5) state,10,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,11,2025-11-23 13_43,True,12.0,False,0.5,False,0.0,0
+Average (w=0.5) state,12,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,13,2025-11-23 13_43,True,7.0,True,0.36666666666666664,False,0.0,0
+Average (w=0.5) state,14,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Average (w=0.5) state,15,2025-11-23 13_43,True,3.0,True,0.4666666666666667,True,0.2,0
+Average (w=0.5) state,16,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) state,17,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.6666666666666666,0
+Average (w=0.5) state,18,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,19,2025-11-23 13_43,True,4.0,True,0.6,True,0.5333333333333333,0
+Average (w=0.5) state,20,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,21,2025-11-23 13_43,True,7.0,True,0.23333333333333334,False,0.0,0
+Average (w=0.5) state,22,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,23,2025-11-23 13_43,True,16.0,False,0.43333333333333335,False,0.0,0
+Average (w=0.5) state,24,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,25,2025-11-23 13_43,True,2.0,True,0.6333333333333333,False,0.0,0
+Average (w=0.5) state,26,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,27,2025-11-23 13_43,True,1.0,True,0.23333333333333334,False,0.0,0
+Average (w=0.5) state,28,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,29,2025-11-23 13_43,True,11.0,False,0.3333333333333333,False,0.0,0
+Average (w=0.5) state,30,2025-11-17 00_00,True,1.0,True,1.0,True,0.06666666666666667,0
+Average (w=0.5) state,31,2025-11-23 13_43,True,8.0,True,0.5,True,0.06666666666666667,0
+Average (w=0.5) state,32,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,33,2025-11-23 13_43,True,5.0,True,0.43333333333333335,False,0.0,0
+Average (w=0.5) state,34,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,35,2025-11-23 13_43,True,5.0,True,0.5,True,0.7333333333333333,0
+Average (w=0.5) state,36,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,37,2025-11-23 13_43,True,2.0,True,0.5666666666666667,True,0.2,0
+Average (w=0.5) state,38,2025-11-17 00_00,True,1.0,True,0.9333333333333333,True,0.06666666666666667,0
+Average (w=0.5) state,39,2025-11-23 13_43,True,11.0,False,0.4,True,0.06666666666666667,1
+Average (w=0.5) state,40,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,41,2025-11-23 13_43,True,4.0,True,0.5333333333333333,False,0.0,2
+Average (w=0.5) state,42,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,43,2025-11-23 13_43,True,1.0,True,0.23333333333333334,True,0.2,0
+Average (w=0.5) state,44,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,45,2025-11-23 13_43,True,21.0,False,0.3,False,0.0,1
+Average (w=0.5) state,46,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,47,2025-11-23 13_43,True,8.0,True,0.3333333333333333,False,0.0,0
+Average (w=0.5) state,48,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) state,49,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.2,0
+Average (w=0.5) state,50,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,51,2025-11-23 13_43,True,1.0,True,0.06666666666666667,False,0.0,0
+Average (w=0.5) state,52,2025-11-17 00_00,True,1.0,True,0.9333333333333333,True,0.06666666666666667,0
+Average (w=0.5) state,53,2025-11-23 13_43,True,21.0,False,0.26666666666666666,True,0.5333333333333333,0
+Average (w=0.5) state,54,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,0
+Average (w=0.5) state,55,2025-11-23 13_43,True,1.0,True,0.4666666666666667,True,0.3333333333333333,0
+Average (w=0.5) state,56,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,57,2025-11-23 13_43,True,9.0,True,0.36666666666666664,False,0.0,0
+Average (w=0.5) state,58,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) state,59,2025-11-23 13_43,True,21.0,False,0.2,False,0.0,2
+Average (w=0.5) state,60,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,61,2025-11-23 13_43,True,10.0,True,0.3333333333333333,True,0.4,0
+Average (w=0.5) state,62,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,63,2025-11-23 13_43,True,21.0,False,0.2,True,0.6666666666666666,0
+Average (w=0.5) state,64,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) state,65,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.5333333333333333,0
+Average (w=0.5) state,66,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,67,2025-11-23 13_43,True,11.0,False,0.43333333333333335,False,0.0,3
+Average (w=0.5) state,68,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,69,2025-11-23 13_43,True,8.0,True,0.26666666666666666,True,0.6666666666666666,0
+Average (w=0.5) state,70,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,71,2025-11-23 13_43,True,6.0,True,0.3333333333333333,False,0.0,1
+Average (w=0.5) state,72,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) state,73,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) state,74,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) state,75,2025-11-23 13_43,True,6.0,True,0.5,True,0.2,1
+Average (w=0.5) state,76,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,77,2025-11-23 13_43,True,1.0,True,0.2,False,0.0,0
+Average (w=0.5) state,78,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,79,2025-11-23 13_43,True,2.0,True,0.5333333333333333,True,0.4666666666666667,0
+Average (w=0.5) state,80,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) state,81,2025-11-23 13_43,True,1.0,True,0.5,True,0.2,0
+Average (w=0.5) state,82,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,83,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.4,4
+Average (w=0.5) state,84,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,85,2025-11-23 13_43,True,4.0,True,0.3333333333333333,True,0.5333333333333333,0
+Average (w=0.5) state,86,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,87,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.4,0
+Average (w=0.5) state,88,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,89,2025-11-23 13_43,True,1.0,True,0.5,False,0.0,0
+Average (w=0.5) state,90,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,91,2025-11-23 13_43,True,4.0,True,0.5,True,0.06666666666666667,0
+Average (w=0.5) state,92,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,93,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.13333333333333333,0
+Average (w=0.5) state,94,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,95,2025-11-23 13_43,True,5.0,True,0.36666666666666664,True,0.06666666666666667,0
+Average (w=0.5) state,96,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state,97,2025-11-23 13_43,True,25.0,False,0.1,False,0.0,0
+Average (w=0.5) state,98,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) state,99,2025-11-23 13_43,True,1.0,True,0.6,True,0.5333333333333333,0
+Average (w=0.5) state,100,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,101,2025-11-23 13_43,True,3.0,True,0.36666666666666664,False,0.0,0
+Average (w=0.5) state,102,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) state,103,2025-11-23 13_43,True,3.0,True,0.5666666666666667,True,0.26666666666666666,0
+Average (w=0.5) state,104,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,105,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) state,106,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state,107,2025-11-23 13_43,True,21.0,False,0.3,False,0.0,0
+Average (w=0.5) state,108,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,109,2025-11-23 13_43,True,11.0,False,0.4,False,0.0,10
+Average (w=0.5) state,110,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) state,111,2025-11-23 13_43,True,1.0,True,0.36666666666666664,False,0.0,0
+Average (w=0.5) state,112,2025-11-17 00_00,True,1.0,True,0.9333333333333333,True,0.06666666666666667,0
+Average (w=0.5) state,113,2025-11-23 13_43,True,5.0,True,0.23333333333333334,True,0.13333333333333333,0
+Average (w=0.5) state,114,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) state,115,2025-11-23 13_43,True,8.0,True,0.26666666666666666,True,0.13333333333333333,0
+Average (w=0.5) state,116,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,117,2025-11-23 13_43,True,8.0,True,0.4,False,0.0,0
+Average (w=0.5) state,118,2025-11-17 00_00,True,1.0,True,0.9666666666666667,True,0.06666666666666667,0
+Average (w=0.5) state,119,2025-11-23 13_43,True,3.0,True,0.43333333333333335,True,0.5333333333333333,0
+Weighted average state,0,2025-11-17 00_00,True,1.0,True,0.8,True,0.06666666666666667,0
+Weighted average state,1,2025-11-23 13_43,True,5.0,True,0.5666666666666667,False,0.0,0
+Weighted average state,2,2025-11-17 00_00,True,3.0,True,0.7,True,0.13333333333333333,0
+Weighted average state,3,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.06666666666666667,0
+Weighted average state,4,2025-11-17 00_00,True,3.0,True,0.7333333333333333,True,0.13333333333333333,0
+Weighted average state,5,2025-11-23 13_43,True,2.0,True,0.6333333333333333,True,0.7333333333333333,7
+Weighted average state,6,2025-11-17 00_00,True,2.0,True,0.8333333333333334,True,0.06666666666666667,0
+Weighted average state,7,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.2,2
+Weighted average state,8,2025-11-17 00_00,True,1.0,True,0.8,True,0.2,0
+Weighted average state,9,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.13333333333333333,5
+Weighted average state,10,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.06666666666666667,0
+Weighted average state,11,2025-11-23 13_43,True,1.0,True,0.5666666666666667,False,0.0,0
+Weighted average state,12,2025-11-17 00_00,True,1.0,True,0.9,False,0.0,0
+Weighted average state,13,2025-11-23 13_43,True,7.0,True,0.5,True,0.06666666666666667,0
+Weighted average state,14,2025-11-17 00_00,True,2.0,True,0.9,True,0.13333333333333333,0
+Weighted average state,15,2025-11-23 13_43,True,3.0,True,0.6333333333333333,True,0.2,0
+Weighted average state,16,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,0
+Weighted average state,17,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.7333333333333333,0
+Weighted average state,18,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.2,0
+Weighted average state,19,2025-11-23 13_43,True,4.0,True,0.7,True,0.4,0
+Weighted average state,20,2025-11-17 00_00,True,1.0,True,0.5666666666666667,False,0.0,0
+Weighted average state,21,2025-11-23 13_43,True,6.0,True,0.43333333333333335,False,0.0,1
+Weighted average state,22,2025-11-17 00_00,True,1.0,True,0.7333333333333333,True,0.13333333333333333,0
+Weighted average state,23,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.13333333333333333,0
+Weighted average state,24,2025-11-17 00_00,True,4.0,True,0.6,True,0.06666666666666667,0
+Weighted average state,25,2025-11-23 13_43,True,2.0,True,0.7333333333333333,False,0.0,0
+Weighted average state,26,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.13333333333333333,0
+Weighted average state,27,2025-11-23 13_43,True,1.0,True,0.43333333333333335,False,0.0,0
+Weighted average state,28,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Weighted average state,29,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,0.13333333333333333,0
+Weighted average state,30,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.13333333333333333,0
+Weighted average state,31,2025-11-23 13_43,True,4.0,True,0.6666666666666666,True,0.06666666666666667,0
+Weighted average state,32,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.13333333333333333,0
+Weighted average state,33,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.06666666666666667,0
+Weighted average state,34,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Weighted average state,35,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.7333333333333333,0
+Weighted average state,36,2025-11-17 00_00,True,4.0,True,0.6333333333333333,True,0.2,0
+Weighted average state,37,2025-11-23 13_43,True,1.0,True,0.9,True,0.13333333333333333,0
+Weighted average state,38,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.13333333333333333,0
+Weighted average state,39,2025-11-23 13_43,True,1.0,True,0.6,True,0.26666666666666666,1
+Weighted average state,40,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.06666666666666667,0
+Weighted average state,41,2025-11-23 13_43,True,3.0,True,0.7333333333333333,True,0.13333333333333333,2
+Weighted average state,42,2025-11-17 00_00,True,1.0,True,0.9,True,0.2,0
+Weighted average state,43,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.2,0
+Weighted average state,44,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.2,0
+Weighted average state,45,2025-11-23 13_43,True,5.0,True,0.4666666666666667,False,0.0,0
+Weighted average state,46,2025-11-17 00_00,True,2.0,True,0.8,True,0.06666666666666667,0
+Weighted average state,47,2025-11-23 13_43,True,7.0,True,0.6333333333333333,False,0.0,0
+Weighted average state,48,2025-11-17 00_00,True,1.0,True,0.6,True,0.06666666666666667,0
+Weighted average state,49,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.2,0
+Weighted average state,50,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.2,0
+Weighted average state,51,2025-11-23 13_43,True,1.0,True,0.3,True,0.06666666666666667,0
+Weighted average state,52,2025-11-17 00_00,True,3.0,True,0.7333333333333333,True,0.13333333333333333,0
+Weighted average state,53,2025-11-23 13_43,True,1.0,True,0.4,True,0.6,0
+Weighted average state,54,2025-11-17 00_00,True,2.0,True,0.7333333333333333,False,0.0,1
+Weighted average state,55,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.26666666666666666,0
+Weighted average state,56,2025-11-17 00_00,True,2.0,True,0.7666666666666667,True,0.13333333333333333,0
+Weighted average state,57,2025-11-23 13_43,True,5.0,True,0.5,False,0.0,0
+Weighted average state,58,2025-11-17 00_00,True,1.0,True,0.7,True,0.06666666666666667,0
+Weighted average state,59,2025-11-23 13_43,True,6.0,True,0.3,False,0.0,2
+Weighted average state,60,2025-11-17 00_00,True,3.0,True,0.6666666666666666,True,0.06666666666666667,0
+Weighted average state,61,2025-11-23 13_43,True,1.0,True,0.5666666666666667,True,0.5333333333333333,0
+Weighted average state,62,2025-11-17 00_00,True,4.0,True,0.5333333333333333,True,0.13333333333333333,0
+Weighted average state,63,2025-11-23 13_43,True,2.0,True,0.6,True,0.7333333333333333,0
+Weighted average state,64,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Weighted average state,65,2025-11-23 13_43,True,1.0,True,0.4666666666666667,True,0.4,0
+Weighted average state,66,2025-11-17 00_00,True,1.0,True,0.6666666666666666,False,0.0,0
+Weighted average state,67,2025-11-23 13_43,True,1.0,True,0.5666666666666667,True,0.06666666666666667,2
+Weighted average state,68,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.13333333333333333,0
+Weighted average state,69,2025-11-23 13_43,True,8.0,True,0.4666666666666667,True,0.7333333333333333,0
+Weighted average state,70,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Weighted average state,71,2025-11-23 13_43,True,2.0,True,0.6,True,0.06666666666666667,1
+Weighted average state,72,2025-11-17 00_00,True,3.0,True,0.6666666666666666,False,0.0,0
+Weighted average state,73,2025-11-23 13_43,True,4.0,True,0.2,True,0.06666666666666667,0
+Weighted average state,74,2025-11-17 00_00,True,1.0,True,0.6,False,0.0,0
+Weighted average state,75,2025-11-23 13_43,True,6.0,True,0.5,True,0.2,1
+Weighted average state,76,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.13333333333333333,0
+Weighted average state,77,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.13333333333333333,0
+Weighted average state,78,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.13333333333333333,0
+Weighted average state,79,2025-11-23 13_43,True,2.0,True,0.6333333333333333,True,0.4666666666666667,0
+Weighted average state,80,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.2,0
+Weighted average state,81,2025-11-23 13_43,True,1.0,True,0.5,True,0.2,0
+Weighted average state,82,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Weighted average state,83,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.26666666666666666,4
+Weighted average state,84,2025-11-17 00_00,True,3.0,True,0.7333333333333333,False,0.0,0
+Weighted average state,85,2025-11-23 13_43,True,4.0,True,0.4,True,0.4,0
+Weighted average state,86,2025-11-17 00_00,True,1.0,True,0.8,True,0.2,0
+Weighted average state,87,2025-11-23 13_43,True,1.0,True,0.7666666666666667,True,0.7333333333333333,0
+Weighted average state,88,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Weighted average state,89,2025-11-23 13_43,True,1.0,True,0.7,True,0.06666666666666667,0
+Weighted average state,90,2025-11-17 00_00,True,1.0,True,0.8,True,0.13333333333333333,0
+Weighted average state,91,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.06666666666666667,0
+Weighted average state,92,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.13333333333333333,0
+Weighted average state,93,2025-11-23 13_43,True,1.0,True,0.7,True,0.13333333333333333,0
+Weighted average state,94,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Weighted average state,95,2025-11-23 13_43,True,4.0,True,0.5,True,0.13333333333333333,2
+Weighted average state,96,2025-11-17 00_00,True,2.0,True,0.8666666666666667,False,0.0,1
+Weighted average state,97,2025-11-23 13_43,True,1.0,True,0.43333333333333335,True,0.06666666666666667,0
+Weighted average state,98,2025-11-17 00_00,True,3.0,True,0.7666666666666667,True,0.2,0
+Weighted average state,99,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.4,0
+Weighted average state,100,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.13333333333333333,0
+Weighted average state,101,2025-11-23 13_43,True,3.0,True,0.5666666666666667,False,0.0,0
+Weighted average state,102,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Weighted average state,103,2025-11-23 13_43,True,3.0,True,0.5666666666666667,True,0.4,0
+Weighted average state,104,2025-11-17 00_00,True,4.0,True,0.6666666666666666,True,0.13333333333333333,0
+Weighted average state,105,2025-11-23 13_43,True,1.0,True,0.26666666666666666,False,0.0,0
+Weighted average state,106,2025-11-17 00_00,True,1.0,True,0.8,True,0.06666666666666667,1
+Weighted average state,107,2025-11-23 13_43,True,9.0,True,0.3333333333333333,True,0.13333333333333333,0
+Weighted average state,108,2025-11-17 00_00,True,1.0,True,0.7,True,0.13333333333333333,0
+Weighted average state,109,2025-11-23 13_43,True,2.0,True,0.43333333333333335,False,0.0,13
+Weighted average state,110,2025-11-17 00_00,True,2.0,True,0.6333333333333333,True,0.06666666666666667,0
+Weighted average state,111,2025-11-23 13_43,True,1.0,True,0.7,True,0.13333333333333333,0
+Weighted average state,112,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Weighted average state,113,2025-11-23 13_43,True,5.0,True,0.5333333333333333,True,0.13333333333333333,0
+Weighted average state,114,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Weighted average state,115,2025-11-23 13_43,True,4.0,True,0.4,True,0.2,0
+Weighted average state,116,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.13333333333333333,0
+Weighted average state,117,2025-11-23 13_43,True,4.0,True,0.6,True,0.06666666666666667,0
+Weighted average state,118,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Weighted average state,119,2025-11-23 13_43,True,1.0,True,0.5,True,0.5333333333333333,0
+Logistic regression state,0,2025-11-17 00_00,True,1.0,True,0.8,True,0.06666666666666667,0
+Logistic regression state,1,2025-11-23 13_43,True,5.0,True,0.4666666666666667,False,0.0,0
+Logistic regression state,2,2025-11-17 00_00,True,3.0,True,0.7,True,0.2,0
+Logistic regression state,3,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.06666666666666667,0
+Logistic regression state,4,2025-11-17 00_00,True,3.0,True,0.7333333333333333,True,0.2,0
+Logistic regression state,5,2025-11-23 13_43,True,9.0,True,0.43333333333333335,True,0.4666666666666667,4
+Logistic regression state,6,2025-11-17 00_00,True,2.0,True,0.8333333333333334,True,0.06666666666666667,0
+Logistic regression state,7,2025-11-23 13_43,True,1.0,True,0.3,True,0.26666666666666666,1
+Logistic regression state,8,2025-11-17 00_00,True,1.0,True,0.8,True,0.26666666666666666,0
+Logistic regression state,9,2025-11-23 13_43,True,4.0,True,0.36666666666666664,True,0.06666666666666667,5
+Logistic regression state,10,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.13333333333333333,0
+Logistic regression state,11,2025-11-23 13_43,True,11.0,False,0.5333333333333333,False,0.0,0
+Logistic regression state,12,2025-11-17 00_00,True,1.0,True,0.9,False,0.0,0
+Logistic regression state,13,2025-11-23 13_43,True,7.0,True,0.5,False,0.0,0
+Logistic regression state,14,2025-11-17 00_00,True,2.0,True,0.9,True,0.13333333333333333,0
+Logistic regression state,15,2025-11-23 13_43,True,3.0,True,0.5666666666666667,True,0.26666666666666666,0
+Logistic regression state,16,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,0
+Logistic regression state,17,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.7333333333333333,0
+Logistic regression state,18,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.26666666666666666,0
+Logistic regression state,19,2025-11-23 13_43,True,4.0,True,0.7,True,0.4,0
+Logistic regression state,20,2025-11-17 00_00,True,1.0,True,0.5666666666666667,False,0.0,0
+Logistic regression state,21,2025-11-23 13_43,True,6.0,True,0.3333333333333333,False,0.0,0
+Logistic regression state,22,2025-11-17 00_00,True,1.0,True,0.7333333333333333,True,0.2,0
+Logistic regression state,23,2025-11-23 13_43,True,4.0,True,0.6,False,0.0,0
+Logistic regression state,24,2025-11-17 00_00,True,4.0,True,0.6,True,0.06666666666666667,0
+Logistic regression state,25,2025-11-23 13_43,True,2.0,True,0.7,False,0.0,0
+Logistic regression state,26,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.13333333333333333,0
+Logistic regression state,27,2025-11-23 13_43,True,1.0,True,0.3,False,0.0,0
+Logistic regression state,28,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Logistic regression state,29,2025-11-23 13_43,True,6.0,True,0.6,True,0.06666666666666667,0
+Logistic regression state,30,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.13333333333333333,0
+Logistic regression state,31,2025-11-23 13_43,True,8.0,True,0.5666666666666667,True,0.06666666666666667,0
+Logistic regression state,32,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.2,0
+Logistic regression state,33,2025-11-23 13_43,True,5.0,True,0.5333333333333333,True,0.06666666666666667,0
+Logistic regression state,34,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Logistic regression state,35,2025-11-23 13_43,True,5.0,True,0.5,True,0.8,0
+Logistic regression state,36,2025-11-17 00_00,True,4.0,True,0.6333333333333333,True,0.26666666666666666,0
+Logistic regression state,37,2025-11-23 13_43,True,2.0,True,0.8333333333333334,True,0.13333333333333333,0
+Logistic regression state,38,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.2,0
+Logistic regression state,39,2025-11-23 13_43,True,4.0,True,0.5333333333333333,True,0.13333333333333333,1
+Logistic regression state,40,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.06666666666666667,0
+Logistic regression state,41,2025-11-23 13_43,True,3.0,True,0.6,True,0.06666666666666667,2
+Logistic regression state,42,2025-11-17 00_00,True,1.0,True,0.9,True,0.26666666666666666,0
+Logistic regression state,43,2025-11-23 13_43,True,1.0,True,0.43333333333333335,True,0.26666666666666666,0
+Logistic regression state,44,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.26666666666666666,0
+Logistic regression state,45,2025-11-23 13_43,True,11.0,False,0.4,False,0.0,0
+Logistic regression state,46,2025-11-17 00_00,True,2.0,True,0.8,True,0.13333333333333333,0
+Logistic regression state,47,2025-11-23 13_43,True,7.0,True,0.5333333333333333,False,0.0,0
+Logistic regression state,48,2025-11-17 00_00,True,1.0,True,0.6,True,0.13333333333333333,0
+Logistic regression state,49,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.26666666666666666,0
+Logistic regression state,50,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.26666666666666666,0
+Logistic regression state,51,2025-11-23 13_43,True,1.0,True,0.1,True,0.06666666666666667,0
+Logistic regression state,52,2025-11-17 00_00,True,3.0,True,0.7333333333333333,True,0.2,0
+Logistic regression state,53,2025-11-23 13_43,True,4.0,True,0.3333333333333333,True,0.6,0
+Logistic regression state,54,2025-11-17 00_00,True,2.0,True,0.7333333333333333,False,0.0,1
+Logistic regression state,55,2025-11-23 13_43,True,1.0,True,0.5,True,0.26666666666666666,0
+Logistic regression state,56,2025-11-17 00_00,True,2.0,True,0.7666666666666667,True,0.2,0
+Logistic regression state,57,2025-11-23 13_43,True,9.0,True,0.36666666666666664,False,0.0,0
+Logistic regression state,58,2025-11-17 00_00,True,1.0,True,0.7,True,0.13333333333333333,0
+Logistic regression state,59,2025-11-23 13_43,True,21.0,False,0.23333333333333334,False,0.0,5
+Logistic regression state,60,2025-11-17 00_00,True,3.0,True,0.6666666666666666,True,0.06666666666666667,0
+Logistic regression state,61,2025-11-23 13_43,True,2.0,True,0.5333333333333333,True,0.4666666666666667,0
+Logistic regression state,62,2025-11-17 00_00,True,4.0,True,0.5333333333333333,True,0.13333333333333333,0
+Logistic regression state,63,2025-11-23 13_43,True,9.0,True,0.4,True,0.6666666666666666,0
+Logistic regression state,64,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Logistic regression state,65,2025-11-23 13_43,True,3.0,True,0.4666666666666667,True,0.4,0
+Logistic regression state,66,2025-11-17 00_00,True,1.0,True,0.6666666666666666,False,0.0,0
+Logistic regression state,67,2025-11-23 13_43,True,4.0,True,0.4666666666666667,False,0.0,2
+Logistic regression state,68,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.13333333333333333,0
+Logistic regression state,69,2025-11-23 13_43,True,8.0,True,0.3333333333333333,True,0.8,0
+Logistic regression state,70,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Logistic regression state,71,2025-11-23 13_43,True,6.0,True,0.4,True,0.06666666666666667,4
+Logistic regression state,72,2025-11-17 00_00,True,3.0,True,0.6666666666666666,False,0.0,0
+Logistic regression state,73,2025-11-23 13_43,True,11.0,False,0.1,False,0.0,0
+Logistic regression state,74,2025-11-17 00_00,True,1.0,True,0.6,False,0.0,0
+Logistic regression state,75,2025-11-23 13_43,True,6.0,True,0.5,True,0.26666666666666666,1
+Logistic regression state,76,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.2,0
+Logistic regression state,77,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.06666666666666667,0
+Logistic regression state,78,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.2,0
+Logistic regression state,79,2025-11-23 13_43,True,2.0,True,0.6666666666666666,True,0.4666666666666667,0
+Logistic regression state,80,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.26666666666666666,0
+Logistic regression state,81,2025-11-23 13_43,True,1.0,True,0.5,True,0.26666666666666666,0
+Logistic regression state,82,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Logistic regression state,83,2025-11-23 13_43,True,5.0,True,0.5666666666666667,True,0.26666666666666666,4
+Logistic regression state,84,2025-11-17 00_00,True,3.0,True,0.7333333333333333,False,0.0,0
+Logistic regression state,85,2025-11-23 13_43,True,4.0,True,0.43333333333333335,True,0.4,0
+Logistic regression state,86,2025-11-17 00_00,True,1.0,True,0.8,True,0.26666666666666666,0
+Logistic regression state,87,2025-11-23 13_43,True,1.0,True,0.7666666666666667,True,0.4,0
+Logistic regression state,88,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Logistic regression state,89,2025-11-23 13_43,True,1.0,True,0.7,True,0.06666666666666667,0
+Logistic regression state,90,2025-11-17 00_00,True,1.0,True,0.8,True,0.13333333333333333,0
+Logistic regression state,91,2025-11-23 13_43,True,4.0,True,0.5333333333333333,True,0.13333333333333333,0
+Logistic regression state,92,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.13333333333333333,0
+Logistic regression state,93,2025-11-23 13_43,True,1.0,True,0.43333333333333335,True,0.13333333333333333,0
+Logistic regression state,94,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Logistic regression state,95,2025-11-23 13_43,True,4.0,True,0.4,True,0.06666666666666667,0
+Logistic regression state,96,2025-11-17 00_00,True,2.0,True,0.8666666666666667,False,0.0,1
+Logistic regression state,97,2025-11-23 13_43,True,4.0,True,0.26666666666666666,False,0.0,0
+Logistic regression state,98,2025-11-17 00_00,True,3.0,True,0.7666666666666667,True,0.26666666666666666,0
+Logistic regression state,99,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.4,0
+Logistic regression state,100,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.2,0
+Logistic regression state,101,2025-11-23 13_43,True,3.0,True,0.5333333333333333,False,0.0,0
+Logistic regression state,102,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Logistic regression state,103,2025-11-23 13_43,True,3.0,True,0.5666666666666667,True,0.3333333333333333,0
+Logistic regression state,104,2025-11-17 00_00,True,4.0,True,0.6666666666666666,True,0.2,0
+Logistic regression state,105,2025-11-23 13_43,True,5.0,True,0.13333333333333333,False,0.0,0
+Logistic regression state,106,2025-11-17 00_00,True,1.0,True,0.8,True,0.13333333333333333,1
+Logistic regression state,107,2025-11-23 13_43,True,1.0,True,0.3333333333333333,False,0.0,0
+Logistic regression state,108,2025-11-17 00_00,True,1.0,True,0.7,True,0.13333333333333333,0
+Logistic regression state,109,2025-11-23 13_43,True,2.0,True,0.5,False,0.0,10
+Logistic regression state,110,2025-11-17 00_00,True,2.0,True,0.6333333333333333,True,0.13333333333333333,0
+Logistic regression state,111,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.06666666666666667,0
+Logistic regression state,112,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Logistic regression state,113,2025-11-23 13_43,True,5.0,True,0.3333333333333333,True,0.13333333333333333,0
+Logistic regression state,114,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Logistic regression state,115,2025-11-23 13_43,True,8.0,True,0.26666666666666666,True,0.13333333333333333,0
+Logistic regression state,116,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.2,0
+Logistic regression state,117,2025-11-23 13_43,True,8.0,True,0.5,False,0.0,0
+Logistic regression state,118,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Logistic regression state,119,2025-11-23 13_43,True,1.0,True,0.5,True,0.5333333333333333,0
+Decision tree (depth 3) state,0,2025-11-17 00_00,True,1.0,True,0.8,True,0.06666666666666667,1
+Decision tree (depth 3) state,1,2025-11-23 13_43,True,24.0,False,0.1,False,0.0,0
+Decision tree (depth 3) state,2,2025-11-17 00_00,True,3.0,True,0.7,True,0.26666666666666666,0
+Decision tree (depth 3) state,3,2025-11-23 13_43,True,9.0,True,0.26666666666666666,True,0.06666666666666667,0
+Decision tree (depth 3) state,4,2025-11-17 00_00,True,3.0,True,0.7666666666666667,True,0.2,0
+Decision tree (depth 3) state,5,2025-11-23 13_43,True,21.0,False,0.3,True,0.3333333333333333,4
+Decision tree (depth 3) state,6,2025-11-17 00_00,True,2.0,True,0.8666666666666667,True,0.13333333333333333,0
+Decision tree (depth 3) state,7,2025-11-23 13_43,True,9.0,True,0.06666666666666667,True,0.13333333333333333,0
+Decision tree (depth 3) state,8,2025-11-17 00_00,True,1.0,True,0.8,True,0.2,0
+Decision tree (depth 3) state,9,2025-11-23 13_43,True,23.0,False,0.03333333333333333,False,0.0,5
+Decision tree (depth 3) state,10,2025-11-17 00_00,True,1.0,True,0.7,True,0.13333333333333333,0
+Decision tree (depth 3) state,11,2025-11-23 13_43,True,13.0,False,0.2,False,0.0,0
+Decision tree (depth 3) state,12,2025-11-17 00_00,True,1.0,True,0.9,False,0.0,0
+Decision tree (depth 3) state,13,2025-11-23 13_43,True,7.0,True,0.16666666666666666,False,0.0,0
+Decision tree (depth 3) state,14,2025-11-17 00_00,True,2.0,True,0.9,True,0.2,0
+Decision tree (depth 3) state,15,2025-11-23 13_43,True,3.0,True,0.23333333333333334,True,0.13333333333333333,0
+Decision tree (depth 3) state,16,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,0
+Decision tree (depth 3) state,17,2025-11-23 13_43,True,1.0,True,0.16666666666666666,True,0.4,0
+Decision tree (depth 3) state,18,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.13333333333333333,0
+Decision tree (depth 3) state,19,2025-11-23 13_43,True,4.0,True,0.43333333333333335,True,0.4,0
+Decision tree (depth 3) state,20,2025-11-17 00_00,True,1.0,True,0.6,False,0.0,0
+Decision tree (depth 3) state,21,2025-11-23 13_43,True,27.0,False,0.06666666666666667,False,0.0,0
+Decision tree (depth 3) state,22,2025-11-17 00_00,True,1.0,True,0.7333333333333333,True,0.26666666666666666,0
+Decision tree (depth 3) state,23,2025-11-23 13_43,True,17.0,False,0.36666666666666664,False,0.0,0
+Decision tree (depth 3) state,24,2025-11-17 00_00,True,4.0,True,0.6333333333333333,True,0.06666666666666667,0
+Decision tree (depth 3) state,25,2025-11-23 13_43,True,2.0,True,0.5333333333333333,False,0.0,0
+Decision tree (depth 3) state,26,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.2,0
+Decision tree (depth 3) state,27,2025-11-23 13_43,True,28.0,False,0.06666666666666667,False,0.0,0
+Decision tree (depth 3) state,28,2025-11-17 00_00,True,1.0,True,0.8,True,0.06666666666666667,0
+Decision tree (depth 3) state,29,2025-11-23 13_43,True,21.0,False,0.23333333333333334,False,0.0,0
+Decision tree (depth 3) state,30,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.2,0
+Decision tree (depth 3) state,31,2025-11-23 13_43,True,8.0,True,0.43333333333333335,True,0.06666666666666667,0
+Decision tree (depth 3) state,32,2025-11-17 00_00,True,1.0,True,0.8,True,0.2,0
+Decision tree (depth 3) state,33,2025-11-23 13_43,True,5.0,True,0.26666666666666666,False,0.0,0
+Decision tree (depth 3) state,34,2025-11-17 00_00,True,1.0,True,0.8,True,0.13333333333333333,0
+Decision tree (depth 3) state,35,2025-11-23 13_43,True,5.0,True,0.36666666666666664,True,0.4,0
+Decision tree (depth 3) state,36,2025-11-17 00_00,True,4.0,True,0.6666666666666666,True,0.13333333333333333,0
+Decision tree (depth 3) state,37,2025-11-23 13_43,True,2.0,True,0.36666666666666664,True,0.13333333333333333,0
+Decision tree (depth 3) state,38,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.26666666666666666,1
+Decision tree (depth 3) state,39,2025-11-23 13_43,True,12.0,False,0.26666666666666666,False,0.0,1
+Decision tree (depth 3) state,40,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.06666666666666667,0
+Decision tree (depth 3) state,41,2025-11-23 13_43,True,14.0,False,0.23333333333333334,False,0.0,1
+Decision tree (depth 3) state,42,2025-11-17 00_00,True,1.0,True,0.9,True,0.2,0
+Decision tree (depth 3) state,43,2025-11-23 13_43,True,1.0,True,0.13333333333333333,True,0.13333333333333333,0
+Decision tree (depth 3) state,44,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.13333333333333333,0
+Decision tree (depth 3) state,45,2025-11-23 13_43,True,21.0,False,0.23333333333333334,False,0.0,0
+Decision tree (depth 3) state,46,2025-11-17 00_00,True,2.0,True,0.8333333333333334,True,0.13333333333333333,0
+Decision tree (depth 3) state,47,2025-11-23 13_43,True,21.0,False,0.23333333333333334,False,0.0,0
+Decision tree (depth 3) state,48,2025-11-17 00_00,True,1.0,True,0.6,True,0.13333333333333333,0
+Decision tree (depth 3) state,49,2025-11-23 13_43,True,21.0,False,0.3,True,0.13333333333333333,0
+Decision tree (depth 3) state,50,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.13333333333333333,0
+Decision tree (depth 3) state,51,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state,52,2025-11-17 00_00,True,3.0,True,0.8,True,0.26666666666666666,0
+Decision tree (depth 3) state,53,2025-11-23 13_43,True,21.0,False,0.16666666666666666,True,0.3333333333333333,0
+Decision tree (depth 3) state,54,2025-11-17 00_00,True,2.0,True,0.7666666666666667,False,0.0,1
+Decision tree (depth 3) state,55,2025-11-23 13_43,True,1.0,True,0.4,True,0.26666666666666666,0
+Decision tree (depth 3) state,56,2025-11-17 00_00,True,2.0,True,0.8,True,0.26666666666666666,0
+Decision tree (depth 3) state,57,2025-11-23 13_43,True,9.0,True,0.3333333333333333,False,0.0,0
+Decision tree (depth 3) state,58,2025-11-17 00_00,True,1.0,True,0.7,True,0.13333333333333333,0
+Decision tree (depth 3) state,59,2025-11-23 13_43,True,21.0,False,0.03333333333333333,False,0.0,0
+Decision tree (depth 3) state,60,2025-11-17 00_00,True,3.0,True,0.7,True,0.13333333333333333,0
+Decision tree (depth 3) state,61,2025-11-23 13_43,True,13.0,False,0.13333333333333333,True,0.3333333333333333,0
+Decision tree (depth 3) state,62,2025-11-17 00_00,True,4.0,True,0.5666666666666667,True,0.2,0
+Decision tree (depth 3) state,63,2025-11-23 13_43,True,21.0,False,0.2,True,0.6666666666666666,0
+Decision tree (depth 3) state,64,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Decision tree (depth 3) state,65,2025-11-23 13_43,True,22.0,False,0.26666666666666666,True,0.4,0
+Decision tree (depth 3) state,66,2025-11-17 00_00,True,1.0,True,0.7,False,0.0,0
+Decision tree (depth 3) state,67,2025-11-23 13_43,True,11.0,False,0.26666666666666666,False,0.0,2
+Decision tree (depth 3) state,68,2025-11-17 00_00,True,1.0,True,0.7,True,0.2,0
+Decision tree (depth 3) state,69,2025-11-23 13_43,True,8.0,True,0.1,True,0.4,0
+Decision tree (depth 3) state,70,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Decision tree (depth 3) state,71,2025-11-23 13_43,True,6.0,True,0.13333333333333333,False,0.0,0
+Decision tree (depth 3) state,72,2025-11-17 00_00,True,3.0,True,0.6666666666666666,False,0.0,0
+Decision tree (depth 3) state,73,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state,74,2025-11-17 00_00,True,1.0,True,0.6,False,0.0,0
+Decision tree (depth 3) state,75,2025-11-23 13_43,True,6.0,True,0.43333333333333335,True,0.13333333333333333,1
+Decision tree (depth 3) state,76,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.26666666666666666,0
+Decision tree (depth 3) state,77,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state,78,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.26666666666666666,0
+Decision tree (depth 3) state,79,2025-11-23 13_43,True,2.0,True,0.4,True,0.4666666666666667,0
+Decision tree (depth 3) state,80,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.13333333333333333,0
+Decision tree (depth 3) state,81,2025-11-23 13_43,True,7.0,True,0.43333333333333335,True,0.13333333333333333,0
+Decision tree (depth 3) state,82,2025-11-17 00_00,True,1.0,True,0.8666666666666667,False,0.0,0
+Decision tree (depth 3) state,83,2025-11-23 13_43,True,21.0,False,0.1,True,0.26666666666666666,4
+Decision tree (depth 3) state,84,2025-11-17 00_00,True,1.0,True,0.7666666666666667,False,0.0,0
+Decision tree (depth 3) state,85,2025-11-23 13_43,True,4.0,True,0.26666666666666666,True,0.4,0
+Decision tree (depth 3) state,86,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.2,0
+Decision tree (depth 3) state,87,2025-11-23 13_43,True,1.0,True,0.26666666666666666,True,0.4,0
+Decision tree (depth 3) state,88,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Decision tree (depth 3) state,89,2025-11-23 13_43,True,16.0,False,0.3,False,0.0,0
+Decision tree (depth 3) state,90,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.2,0
+Decision tree (depth 3) state,91,2025-11-23 13_43,True,4.0,True,0.3,False,0.0,0
+Decision tree (depth 3) state,92,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.2,0
+Decision tree (depth 3) state,93,2025-11-23 13_43,True,21.0,False,0.3,True,0.06666666666666667,0
+Decision tree (depth 3) state,94,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Decision tree (depth 3) state,95,2025-11-23 13_43,True,22.0,False,0.26666666666666666,True,0.06666666666666667,0
+Decision tree (depth 3) state,96,2025-11-17 00_00,True,2.0,True,0.8666666666666667,False,0.0,2
+Decision tree (depth 3) state,97,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state,98,2025-11-17 00_00,True,3.0,True,0.7666666666666667,True,0.13333333333333333,0
+Decision tree (depth 3) state,99,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.4,0
+Decision tree (depth 3) state,100,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.2,0
+Decision tree (depth 3) state,101,2025-11-23 13_43,True,3.0,True,0.3,False,0.0,0
+Decision tree (depth 3) state,102,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Decision tree (depth 3) state,103,2025-11-23 13_43,True,3.0,True,0.4666666666666667,True,0.26666666666666666,0
+Decision tree (depth 3) state,104,2025-11-17 00_00,True,4.0,True,0.7,True,0.26666666666666666,0
+Decision tree (depth 3) state,105,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state,106,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.13333333333333333,2
+Decision tree (depth 3) state,107,2025-11-23 13_43,True,22.0,False,0.2,False,0.0,0
+Decision tree (depth 3) state,108,2025-11-17 00_00,True,1.0,True,0.7,True,0.2,0
+Decision tree (depth 3) state,109,2025-11-23 13_43,True,11.0,False,0.2,False,0.0,10
+Decision tree (depth 3) state,110,2025-11-17 00_00,True,2.0,True,0.6333333333333333,True,0.13333333333333333,0
+Decision tree (depth 3) state,111,2025-11-23 13_43,True,1.0,True,0.1,False,0.0,0
+Decision tree (depth 3) state,112,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.13333333333333333,0
+Decision tree (depth 3) state,113,2025-11-23 13_43,True,5.0,True,0.06666666666666667,True,0.06666666666666667,0
+Decision tree (depth 3) state,114,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Decision tree (depth 3) state,115,2025-11-23 13_43,True,8.0,True,0.26666666666666666,True,0.13333333333333333,0
+Decision tree (depth 3) state,116,2025-11-17 00_00,True,2.0,True,0.7,True,0.26666666666666666,0
+Decision tree (depth 3) state,117,2025-11-23 13_43,True,8.0,True,0.23333333333333334,False,0.0,0
+Decision tree (depth 3) state,118,2025-11-17 00_00,True,1.0,True,0.9,True,0.13333333333333333,0
+Decision tree (depth 3) state,119,2025-11-23 13_43,True,9.0,True,0.36666666666666664,True,0.5333333333333333,0
+Fuzzy state+EMA0.3,0,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,1,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,1
+Fuzzy state+EMA0.3,2,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,3,2025-11-23 13_43,True,11.0,False,0.3,True,0.06666666666666667,3
+Fuzzy state+EMA0.3,4,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Fuzzy state+EMA0.3,5,2025-11-23 13_43,True,1.0,True,0.43333333333333335,True,0.4666666666666667,9
+Fuzzy state+EMA0.3,6,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,7,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Fuzzy state+EMA0.3,8,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,4
+Fuzzy state+EMA0.3,9,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,10
+Fuzzy state+EMA0.3,10,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,11,2025-11-23 13_43,True,13.0,False,0.5333333333333333,False,0.0,1
+Fuzzy state+EMA0.3,12,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,13,2025-11-23 13_43,True,16.0,False,0.26666666666666666,False,0.0,2
+Fuzzy state+EMA0.3,14,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Fuzzy state+EMA0.3,15,2025-11-23 13_43,True,4.0,True,0.6333333333333333,False,0.0,0
+Fuzzy state+EMA0.3,16,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Fuzzy state+EMA0.3,17,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,1.0,4
+Fuzzy state+EMA0.3,18,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,2
+Fuzzy state+EMA0.3,19,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,0.7333333333333333,2
+Fuzzy state+EMA0.3,20,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,4
+Fuzzy state+EMA0.3,21,2025-11-23 13_43,True,25.0,False,0.2,False,0.0,2
+Fuzzy state+EMA0.3,22,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,23,2025-11-23 13_43,True,19.0,False,0.4,False,0.0,3
+Fuzzy state+EMA0.3,24,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Fuzzy state+EMA0.3,25,2025-11-23 13_43,True,3.0,True,0.7333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,26,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Fuzzy state+EMA0.3,27,2025-11-23 13_43,True,26.0,False,0.16666666666666666,False,0.0,4
+Fuzzy state+EMA0.3,28,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,29,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,4
+Fuzzy state+EMA0.3,30,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,31,2025-11-23 13_43,True,9.0,True,0.43333333333333335,False,0.0,15
+Fuzzy state+EMA0.3,32,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,2
+Fuzzy state+EMA0.3,33,2025-11-23 13_43,True,6.0,True,0.5,False,0.0,2
+Fuzzy state+EMA0.3,34,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,35,2025-11-23 13_43,True,1.0,True,0.5,True,0.8666666666666667,2
+Fuzzy state+EMA0.3,36,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,4
+Fuzzy state+EMA0.3,37,2025-11-23 13_43,True,3.0,True,0.7333333333333333,True,0.26666666666666666,2
+Fuzzy state+EMA0.3,38,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,4
+Fuzzy state+EMA0.3,39,2025-11-23 13_43,True,14.0,False,0.43333333333333335,True,0.3333333333333333,7
+Fuzzy state+EMA0.3,40,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,41,2025-11-23 13_43,True,14.0,False,0.5666666666666667,False,0.0,15
+Fuzzy state+EMA0.3,42,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,2
+Fuzzy state+EMA0.3,43,2025-11-23 13_43,True,10.0,True,0.1,False,0.0,0
+Fuzzy state+EMA0.3,44,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,4
+Fuzzy state+EMA0.3,45,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,4
+Fuzzy state+EMA0.3,46,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,47,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,8
+Fuzzy state+EMA0.3,48,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,4
+Fuzzy state+EMA0.3,49,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,2
+Fuzzy state+EMA0.3,50,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,4
+Fuzzy state+EMA0.3,51,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Fuzzy state+EMA0.3,52,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,53,2025-11-23 13_43,True,24.0,False,0.23333333333333334,True,0.8,4
+Fuzzy state+EMA0.3,54,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,4
+Fuzzy state+EMA0.3,55,2025-11-23 13_43,True,1.0,True,0.6,True,0.26666666666666666,2
+Fuzzy state+EMA0.3,56,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,4
+Fuzzy state+EMA0.3,57,2025-11-23 13_43,True,10.0,True,0.26666666666666666,False,0.0,4
+Fuzzy state+EMA0.3,58,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Fuzzy state+EMA0.3,59,2025-11-23 13_43,True,24.0,False,0.23333333333333334,False,0.0,15
+Fuzzy state+EMA0.3,60,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,61,2025-11-23 13_43,True,14.0,False,0.4,True,0.8,3
+Fuzzy state+EMA0.3,62,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,2
+Fuzzy state+EMA0.3,63,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.6666666666666666,0
+Fuzzy state+EMA0.3,64,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,65,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.6666666666666666,5
+Fuzzy state+EMA0.3,66,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Fuzzy state+EMA0.3,67,2025-11-23 13_43,True,12.0,False,0.4666666666666667,False,0.0,6
+Fuzzy state+EMA0.3,68,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,69,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.9333333333333333,1
+Fuzzy state+EMA0.3,70,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,2
+Fuzzy state+EMA0.3,71,2025-11-23 13_43,True,7.0,True,0.4,False,0.0,0
+Fuzzy state+EMA0.3,72,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Fuzzy state+EMA0.3,73,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Fuzzy state+EMA0.3,74,2025-11-17 00_00,True,3.0,True,0.8333333333333334,False,0.0,4
+Fuzzy state+EMA0.3,75,2025-11-23 13_43,True,7.0,True,0.43333333333333335,False,0.0,4
+Fuzzy state+EMA0.3,76,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,77,2025-11-23 13_43,True,3.0,True,0.16666666666666666,False,0.0,0
+Fuzzy state+EMA0.3,78,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,79,2025-11-23 13_43,True,1.0,True,0.7,True,0.4,3
+Fuzzy state+EMA0.3,80,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,3
+Fuzzy state+EMA0.3,81,2025-11-23 13_43,True,8.0,True,0.36666666666666664,False,0.0,2
+Fuzzy state+EMA0.3,82,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,2
+Fuzzy state+EMA0.3,83,2025-11-23 13_43,True,22.0,False,0.3,True,0.6,10
+Fuzzy state+EMA0.3,84,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,4
+Fuzzy state+EMA0.3,85,2025-11-23 13_43,True,20.0,False,0.26666666666666666,True,0.7333333333333333,0
+Fuzzy state+EMA0.3,86,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,4
+Fuzzy state+EMA0.3,87,2025-11-23 13_43,True,2.0,True,0.7666666666666667,True,0.7333333333333333,3
+Fuzzy state+EMA0.3,88,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Fuzzy state+EMA0.3,89,2025-11-23 13_43,True,3.0,True,0.6,False,0.0,3
+Fuzzy state+EMA0.3,90,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,91,2025-11-23 13_43,True,5.0,True,0.4666666666666667,False,0.0,2
+Fuzzy state+EMA0.3,92,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,93,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,3
+Fuzzy state+EMA0.3,94,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,95,2025-11-23 13_43,True,25.0,False,0.2,False,0.0,4
+Fuzzy state+EMA0.3,96,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,5
+Fuzzy state+EMA0.3,97,2025-11-23 13_43,True,30.0,False,0.03333333333333333,False,0.0,0
+Fuzzy state+EMA0.3,98,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,4
+Fuzzy state+EMA0.3,99,2025-11-23 13_43,True,1.0,True,0.7666666666666667,True,0.7333333333333333,1
+Fuzzy state+EMA0.3,100,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,4
+Fuzzy state+EMA0.3,101,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,0
+Fuzzy state+EMA0.3,102,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,103,2025-11-23 13_43,True,4.0,True,0.5,True,0.6666666666666666,2
+Fuzzy state+EMA0.3,104,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,4
+Fuzzy state+EMA0.3,105,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Fuzzy state+EMA0.3,106,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,4
+Fuzzy state+EMA0.3,107,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,4
+Fuzzy state+EMA0.3,108,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Fuzzy state+EMA0.3,109,2025-11-23 13_43,True,12.0,False,0.43333333333333335,False,0.0,15
+Fuzzy state+EMA0.3,110,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,2
+Fuzzy state+EMA0.3,111,2025-11-23 13_43,True,2.0,True,0.4,False,0.0,3
+Fuzzy state+EMA0.3,112,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,113,2025-11-23 13_43,True,23.0,False,0.16666666666666666,False,0.0,0
+Fuzzy state+EMA0.3,114,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,4
+Fuzzy state+EMA0.3,115,2025-11-23 13_43,True,9.0,True,0.3,True,0.13333333333333333,0
+Fuzzy state+EMA0.3,116,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,117,2025-11-23 13_43,True,9.0,True,0.43333333333333335,False,0.0,2
+Fuzzy state+EMA0.3,118,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Fuzzy state+EMA0.3,119,2025-11-23 13_43,True,1.0,True,0.4666666666666667,True,0.4666666666666667,5
+Average fixed 0.5 state+EMA0.3,0,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,1,2025-11-23 13_43,True,24.0,False,0.2,False,0.0,0
+Average fixed 0.5 state+EMA0.3,2,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Average fixed 0.5 state+EMA0.3,3,2025-11-23 13_43,True,24.0,False,0.2,False,0.0,1
+Average fixed 0.5 state+EMA0.3,4,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,5,2025-11-23 13_43,True,22.0,False,0.3,True,0.4666666666666667,6
+Average fixed 0.5 state+EMA0.3,6,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average fixed 0.5 state+EMA0.3,7,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average fixed 0.5 state+EMA0.3,8,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,9,2025-11-23 13_43,True,23.0,False,0.2,False,0.0,6
+Average fixed 0.5 state+EMA0.3,10,2025-11-17 00_00,True,6.0,True,0.8333333333333334,False,0.0,1
+Average fixed 0.5 state+EMA0.3,11,2025-11-23 13_43,True,14.0,False,0.3,False,0.0,0
+Average fixed 0.5 state+EMA0.3,12,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average fixed 0.5 state+EMA0.3,13,2025-11-23 13_43,True,16.0,False,0.13333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,14,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,15,2025-11-23 13_43,True,4.0,True,0.36666666666666664,False,0.0,0
+Average fixed 0.5 state+EMA0.3,16,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,17,2025-11-23 13_43,True,1.0,True,0.23333333333333334,True,0.8,0
+Average fixed 0.5 state+EMA0.3,18,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,19,2025-11-23 13_43,True,5.0,True,0.5666666666666667,True,0.6,1
+Average fixed 0.5 state+EMA0.3,20,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,21,2025-11-23 13_43,True,26.0,False,0.13333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,22,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,23,2025-11-23 13_43,True,18.0,False,0.36666666666666664,False,0.0,1
+Average fixed 0.5 state+EMA0.3,24,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Average fixed 0.5 state+EMA0.3,25,2025-11-23 13_43,True,4.0,True,0.5333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,26,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,27,2025-11-23 13_43,True,27.0,False,0.1,False,0.0,0
+Average fixed 0.5 state+EMA0.3,28,2025-11-17 00_00,True,6.0,True,0.8333333333333334,False,0.0,1
+Average fixed 0.5 state+EMA0.3,29,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,1
+Average fixed 0.5 state+EMA0.3,30,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average fixed 0.5 state+EMA0.3,31,2025-11-23 13_43,True,9.0,True,0.43333333333333335,False,0.0,2
+Average fixed 0.5 state+EMA0.3,32,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,33,2025-11-23 13_43,True,6.0,True,0.4,False,0.0,0
+Average fixed 0.5 state+EMA0.3,34,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,2
+Average fixed 0.5 state+EMA0.3,35,2025-11-23 13_43,True,6.0,True,0.4,True,0.9333333333333333,1
+Average fixed 0.5 state+EMA0.3,36,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Average fixed 0.5 state+EMA0.3,37,2025-11-23 13_43,True,4.0,True,0.5333333333333333,True,0.26666666666666666,0
+Average fixed 0.5 state+EMA0.3,38,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,39,2025-11-23 13_43,True,23.0,False,0.26666666666666666,True,0.13333333333333333,3
+Average fixed 0.5 state+EMA0.3,40,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,3
+Average fixed 0.5 state+EMA0.3,41,2025-11-23 13_43,True,13.0,False,0.43333333333333335,False,0.0,12
+Average fixed 0.5 state+EMA0.3,42,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,43,2025-11-23 13_43,True,10.0,True,0.03333333333333333,False,0.0,0
+Average fixed 0.5 state+EMA0.3,44,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,45,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,2
+Average fixed 0.5 state+EMA0.3,46,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,47,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,7
+Average fixed 0.5 state+EMA0.3,48,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,49,2025-11-23 13_43,True,23.0,False,0.26666666666666666,True,0.06666666666666667,1
+Average fixed 0.5 state+EMA0.3,50,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,51,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average fixed 0.5 state+EMA0.3,52,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,53,2025-11-23 13_43,True,25.0,False,0.2,True,0.4666666666666667,1
+Average fixed 0.5 state+EMA0.3,54,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average fixed 0.5 state+EMA0.3,55,2025-11-23 13_43,True,1.0,True,0.43333333333333335,True,0.2,1
+Average fixed 0.5 state+EMA0.3,56,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average fixed 0.5 state+EMA0.3,57,2025-11-23 13_43,True,10.0,True,0.23333333333333334,False,0.0,2
+Average fixed 0.5 state+EMA0.3,58,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,59,2025-11-23 13_43,True,25.0,False,0.06666666666666667,False,0.0,0
+Average fixed 0.5 state+EMA0.3,60,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,61,2025-11-23 13_43,True,14.0,False,0.23333333333333334,True,0.4666666666666667,0
+Average fixed 0.5 state+EMA0.3,62,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,63,2025-11-23 13_43,True,1.0,True,0.2,True,0.6666666666666666,0
+Average fixed 0.5 state+EMA0.3,64,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,65,2025-11-23 13_43,True,1.0,True,0.26666666666666666,True,0.6,2
+Average fixed 0.5 state+EMA0.3,66,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,67,2025-11-23 13_43,True,23.0,False,0.2,False,0.0,4
+Average fixed 0.5 state+EMA0.3,68,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,69,2025-11-23 13_43,True,28.0,False,0.06666666666666667,True,0.6666666666666666,0
+Average fixed 0.5 state+EMA0.3,70,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,71,2025-11-23 13_43,True,7.0,True,0.26666666666666666,False,0.0,0
+Average fixed 0.5 state+EMA0.3,72,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,73,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average fixed 0.5 state+EMA0.3,74,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Average fixed 0.5 state+EMA0.3,75,2025-11-23 13_43,True,7.0,True,0.43333333333333335,False,0.0,2
+Average fixed 0.5 state+EMA0.3,76,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,77,2025-11-23 13_43,True,5.0,True,0.03333333333333333,False,0.0,0
+Average fixed 0.5 state+EMA0.3,78,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,79,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.4,1
+Average fixed 0.5 state+EMA0.3,80,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,81,2025-11-23 13_43,True,8.0,True,0.3333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,82,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,83,2025-11-23 13_43,True,24.0,False,0.23333333333333334,True,0.6,5
+Average fixed 0.5 state+EMA0.3,84,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,85,2025-11-23 13_43,True,19.0,False,0.2,True,0.6,0
+Average fixed 0.5 state+EMA0.3,86,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,87,2025-11-23 13_43,True,2.0,True,0.6333333333333333,True,0.5333333333333333,2
+Average fixed 0.5 state+EMA0.3,88,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,89,2025-11-23 13_43,True,6.0,True,0.3333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,90,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,91,2025-11-23 13_43,True,5.0,True,0.43333333333333335,False,0.0,1
+Average fixed 0.5 state+EMA0.3,92,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,93,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,1
+Average fixed 0.5 state+EMA0.3,94,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,95,2025-11-23 13_43,True,24.0,False,0.23333333333333334,False,0.0,2
+Average fixed 0.5 state+EMA0.3,96,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Average fixed 0.5 state+EMA0.3,97,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average fixed 0.5 state+EMA0.3,98,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,99,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.6,0
+Average fixed 0.5 state+EMA0.3,100,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,101,2025-11-23 13_43,True,21.0,False,0.26666666666666666,False,0.0,0
+Average fixed 0.5 state+EMA0.3,102,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,103,2025-11-23 13_43,True,4.0,True,0.5,True,0.3333333333333333,0
+Average fixed 0.5 state+EMA0.3,104,2025-11-17 00_00,True,4.0,True,0.9,True,0.06666666666666667,2
+Average fixed 0.5 state+EMA0.3,105,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average fixed 0.5 state+EMA0.3,106,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Average fixed 0.5 state+EMA0.3,107,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,1
+Average fixed 0.5 state+EMA0.3,108,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,109,2025-11-23 13_43,True,23.0,False,0.23333333333333334,False,0.0,12
+Average fixed 0.5 state+EMA0.3,110,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,111,2025-11-23 13_43,True,2.0,True,0.26666666666666666,False,0.0,0
+Average fixed 0.5 state+EMA0.3,112,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average fixed 0.5 state+EMA0.3,113,2025-11-23 13_43,True,23.0,False,0.06666666666666667,False,0.0,0
+Average fixed 0.5 state+EMA0.3,114,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average fixed 0.5 state+EMA0.3,115,2025-11-23 13_43,True,9.0,True,0.2,False,0.0,0
+Average fixed 0.5 state+EMA0.3,116,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average fixed 0.5 state+EMA0.3,117,2025-11-23 13_43,True,9.0,True,0.26666666666666666,False,0.0,1
+Average fixed 0.5 state+EMA0.3,118,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average fixed 0.5 state+EMA0.3,119,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.4666666666666667,2
+Average (w=0.5) state+EMA0.3,0,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,1,2025-11-23 13_43,True,24.0,False,0.2,False,0.0,0
+Average (w=0.5) state+EMA0.3,2,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Average (w=0.5) state+EMA0.3,3,2025-11-23 13_43,True,24.0,False,0.16666666666666666,False,0.0,1
+Average (w=0.5) state+EMA0.3,4,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,5,2025-11-23 13_43,True,22.0,False,0.3,True,0.4666666666666667,6
+Average (w=0.5) state+EMA0.3,6,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Average (w=0.5) state+EMA0.3,7,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) state+EMA0.3,8,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,9,2025-11-23 13_43,True,23.0,False,0.2,False,0.0,6
+Average (w=0.5) state+EMA0.3,10,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,11,2025-11-23 13_43,True,14.0,False,0.3,False,0.0,0
+Average (w=0.5) state+EMA0.3,12,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average (w=0.5) state+EMA0.3,13,2025-11-23 13_43,True,16.0,False,0.1,False,0.0,1
+Average (w=0.5) state+EMA0.3,14,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,15,2025-11-23 13_43,True,4.0,True,0.36666666666666664,False,0.0,0
+Average (w=0.5) state+EMA0.3,16,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,17,2025-11-23 13_43,True,1.0,True,0.23333333333333334,True,0.8,0
+Average (w=0.5) state+EMA0.3,18,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,19,2025-11-23 13_43,True,5.0,True,0.5,True,0.6,1
+Average (w=0.5) state+EMA0.3,20,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average (w=0.5) state+EMA0.3,21,2025-11-23 13_43,True,26.0,False,0.13333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,22,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,23,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,24,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Average (w=0.5) state+EMA0.3,25,2025-11-23 13_43,True,4.0,True,0.4666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,26,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,27,2025-11-23 13_43,True,27.0,False,0.1,False,0.0,0
+Average (w=0.5) state+EMA0.3,28,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,29,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,1
+Average (w=0.5) state+EMA0.3,30,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average (w=0.5) state+EMA0.3,31,2025-11-23 13_43,True,9.0,True,0.43333333333333335,False,0.0,2
+Average (w=0.5) state+EMA0.3,32,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average (w=0.5) state+EMA0.3,33,2025-11-23 13_43,True,6.0,True,0.4,False,0.0,0
+Average (w=0.5) state+EMA0.3,34,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,35,2025-11-23 13_43,True,6.0,True,0.4,True,0.8,1
+Average (w=0.5) state+EMA0.3,36,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Average (w=0.5) state+EMA0.3,37,2025-11-23 13_43,True,4.0,True,0.5333333333333333,True,0.26666666666666666,0
+Average (w=0.5) state+EMA0.3,38,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,39,2025-11-23 13_43,True,23.0,False,0.26666666666666666,True,0.13333333333333333,3
+Average (w=0.5) state+EMA0.3,40,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,3
+Average (w=0.5) state+EMA0.3,41,2025-11-23 13_43,True,13.0,False,0.43333333333333335,False,0.0,12
+Average (w=0.5) state+EMA0.3,42,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,43,2025-11-23 13_43,True,10.0,True,0.03333333333333333,False,0.0,0
+Average (w=0.5) state+EMA0.3,44,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,45,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,2
+Average (w=0.5) state+EMA0.3,46,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,47,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,7
+Average (w=0.5) state+EMA0.3,48,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,49,2025-11-23 13_43,True,23.0,False,0.26666666666666666,True,0.06666666666666667,1
+Average (w=0.5) state+EMA0.3,50,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,51,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) state+EMA0.3,52,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Average (w=0.5) state+EMA0.3,53,2025-11-23 13_43,True,25.0,False,0.2,True,0.4666666666666667,1
+Average (w=0.5) state+EMA0.3,54,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Average (w=0.5) state+EMA0.3,55,2025-11-23 13_43,True,1.0,True,0.43333333333333335,True,0.2,1
+Average (w=0.5) state+EMA0.3,56,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,57,2025-11-23 13_43,True,10.0,True,0.23333333333333334,False,0.0,2
+Average (w=0.5) state+EMA0.3,58,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,59,2025-11-23 13_43,True,25.0,False,0.06666666666666667,False,0.0,0
+Average (w=0.5) state+EMA0.3,60,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,61,2025-11-23 13_43,True,14.0,False,0.2,True,0.4666666666666667,0
+Average (w=0.5) state+EMA0.3,62,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average (w=0.5) state+EMA0.3,63,2025-11-23 13_43,True,1.0,True,0.2,True,0.6666666666666666,0
+Average (w=0.5) state+EMA0.3,64,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,65,2025-11-23 13_43,True,1.0,True,0.26666666666666666,True,0.6,2
+Average (w=0.5) state+EMA0.3,66,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,67,2025-11-23 13_43,True,23.0,False,0.2,False,0.0,4
+Average (w=0.5) state+EMA0.3,68,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,69,2025-11-23 13_43,True,28.0,False,0.06666666666666667,True,0.6666666666666666,0
+Average (w=0.5) state+EMA0.3,70,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average (w=0.5) state+EMA0.3,71,2025-11-23 13_43,True,7.0,True,0.23333333333333334,False,0.0,0
+Average (w=0.5) state+EMA0.3,72,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average (w=0.5) state+EMA0.3,73,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) state+EMA0.3,74,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Average (w=0.5) state+EMA0.3,75,2025-11-23 13_43,True,7.0,True,0.43333333333333335,False,0.0,2
+Average (w=0.5) state+EMA0.3,76,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average (w=0.5) state+EMA0.3,77,2025-11-23 13_43,True,5.0,True,0.03333333333333333,False,0.0,0
+Average (w=0.5) state+EMA0.3,78,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,79,2025-11-23 13_43,True,1.0,True,0.5,True,0.4,1
+Average (w=0.5) state+EMA0.3,80,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,81,2025-11-23 13_43,True,8.0,True,0.3333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,82,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average (w=0.5) state+EMA0.3,83,2025-11-23 13_43,True,24.0,False,0.23333333333333334,True,0.6,5
+Average (w=0.5) state+EMA0.3,84,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Average (w=0.5) state+EMA0.3,85,2025-11-23 13_43,True,19.0,False,0.2,True,0.6,0
+Average (w=0.5) state+EMA0.3,86,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,87,2025-11-23 13_43,True,2.0,True,0.6333333333333333,True,0.5333333333333333,1
+Average (w=0.5) state+EMA0.3,88,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,89,2025-11-23 13_43,True,6.0,True,0.3,False,0.0,1
+Average (w=0.5) state+EMA0.3,90,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,91,2025-11-23 13_43,True,5.0,True,0.43333333333333335,False,0.0,1
+Average (w=0.5) state+EMA0.3,92,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,93,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,1
+Average (w=0.5) state+EMA0.3,94,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,95,2025-11-23 13_43,True,24.0,False,0.23333333333333334,False,0.0,2
+Average (w=0.5) state+EMA0.3,96,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Average (w=0.5) state+EMA0.3,97,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) state+EMA0.3,98,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,99,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.6,0
+Average (w=0.5) state+EMA0.3,100,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,101,2025-11-23 13_43,True,21.0,False,0.26666666666666666,False,0.0,0
+Average (w=0.5) state+EMA0.3,102,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,103,2025-11-23 13_43,True,4.0,True,0.5,True,0.3333333333333333,0
+Average (w=0.5) state+EMA0.3,104,2025-11-17 00_00,True,4.0,True,0.9,True,0.06666666666666667,2
+Average (w=0.5) state+EMA0.3,105,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) state+EMA0.3,106,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Average (w=0.5) state+EMA0.3,107,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,1
+Average (w=0.5) state+EMA0.3,108,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,109,2025-11-23 13_43,True,23.0,False,0.2,False,0.0,12
+Average (w=0.5) state+EMA0.3,110,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,111,2025-11-23 13_43,True,3.0,True,0.23333333333333334,False,0.0,0
+Average (w=0.5) state+EMA0.3,112,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Average (w=0.5) state+EMA0.3,113,2025-11-23 13_43,True,23.0,False,0.06666666666666667,False,0.0,0
+Average (w=0.5) state+EMA0.3,114,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Average (w=0.5) state+EMA0.3,115,2025-11-23 13_43,True,9.0,True,0.2,False,0.0,0
+Average (w=0.5) state+EMA0.3,116,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) state+EMA0.3,117,2025-11-23 13_43,True,9.0,True,0.26666666666666666,False,0.0,1
+Average (w=0.5) state+EMA0.3,118,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) state+EMA0.3,119,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.4666666666666667,2
+Weighted average state+EMA0.3,0,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,2
+Weighted average state+EMA0.3,1,2025-11-23 13_43,True,7.0,True,0.6,False,0.0,1
+Weighted average state+EMA0.3,2,2025-11-17 00_00,True,4.0,True,0.8,False,0.0,3
+Weighted average state+EMA0.3,3,2025-11-23 13_43,True,2.0,True,0.6,False,0.0,3
+Weighted average state+EMA0.3,4,2025-11-17 00_00,True,4.0,True,0.8666666666666667,False,0.0,1
+Weighted average state+EMA0.3,5,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,1.0,15
+Weighted average state+EMA0.3,6,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,3
+Weighted average state+EMA0.3,7,2025-11-23 13_43,True,3.0,True,0.3333333333333333,True,0.4666666666666667,3
+Weighted average state+EMA0.3,8,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,2
+Weighted average state+EMA0.3,9,2025-11-23 13_43,True,3.0,True,0.6333333333333333,False,0.0,15
+Weighted average state+EMA0.3,10,2025-11-17 00_00,True,6.0,True,0.7,False,0.0,1
+Weighted average state+EMA0.3,11,2025-11-23 13_43,True,12.0,False,0.6,False,0.0,1
+Weighted average state+EMA0.3,12,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Weighted average state+EMA0.3,13,2025-11-23 13_43,True,8.0,True,0.6333333333333333,False,0.0,1
+Weighted average state+EMA0.3,14,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Weighted average state+EMA0.3,15,2025-11-23 13_43,True,3.0,True,0.7333333333333333,True,0.26666666666666666,0
+Weighted average state+EMA0.3,16,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Weighted average state+EMA0.3,17,2025-11-23 13_43,True,1.0,True,0.4,True,1.0,6
+Weighted average state+EMA0.3,18,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,1
+Weighted average state+EMA0.3,19,2025-11-23 13_43,True,3.0,True,0.9,True,0.7333333333333333,2
+Weighted average state+EMA0.3,20,2025-11-17 00_00,True,2.0,True,0.6333333333333333,False,0.0,1
+Weighted average state+EMA0.3,21,2025-11-23 13_43,True,8.0,True,0.4,False,0.0,2
+Weighted average state+EMA0.3,22,2025-11-17 00_00,True,2.0,True,0.8666666666666667,False,0.0,2
+Weighted average state+EMA0.3,23,2025-11-23 13_43,True,2.0,True,0.5666666666666667,True,0.5333333333333333,2
+Weighted average state+EMA0.3,24,2025-11-17 00_00,True,5.0,True,0.7333333333333333,False,0.0,2
+Weighted average state+EMA0.3,25,2025-11-23 13_43,True,3.0,True,0.9333333333333333,False,0.0,2
+Weighted average state+EMA0.3,26,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,1
+Weighted average state+EMA0.3,27,2025-11-23 13_43,True,10.0,True,0.3,False,0.0,15
+Weighted average state+EMA0.3,28,2025-11-17 00_00,True,6.0,True,0.8333333333333334,False,0.0,1
+Weighted average state+EMA0.3,29,2025-11-23 13_43,True,2.0,True,0.8666666666666667,False,0.0,2
+Weighted average state+EMA0.3,30,2025-11-17 00_00,True,3.0,True,0.8333333333333334,False,0.0,2
+Weighted average state+EMA0.3,31,2025-11-23 13_43,True,7.0,True,0.6,False,0.0,15
+Weighted average state+EMA0.3,32,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Weighted average state+EMA0.3,33,2025-11-23 13_43,True,3.0,True,0.6666666666666666,False,0.0,1
+Weighted average state+EMA0.3,34,2025-11-17 00_00,True,6.0,True,0.8333333333333334,False,0.0,2
+Weighted average state+EMA0.3,35,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,1.0,2
+Weighted average state+EMA0.3,36,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,3
+Weighted average state+EMA0.3,37,2025-11-23 13_43,True,2.0,True,0.9666666666666667,True,0.26666666666666666,1
+Weighted average state+EMA0.3,38,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,2
+Weighted average state+EMA0.3,39,2025-11-23 13_43,True,2.0,True,0.7666666666666667,True,0.6666666666666666,15
+Weighted average state+EMA0.3,40,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,3
+Weighted average state+EMA0.3,41,2025-11-23 13_43,True,4.0,True,0.9,False,0.0,15
+Weighted average state+EMA0.3,42,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,2
+Weighted average state+EMA0.3,43,2025-11-23 13_43,True,2.0,True,0.8,True,0.26666666666666666,0
+Weighted average state+EMA0.3,44,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Weighted average state+EMA0.3,45,2025-11-23 13_43,True,11.0,False,0.43333333333333335,False,0.0,3
+Weighted average state+EMA0.3,46,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,1
+Weighted average state+EMA0.3,47,2025-11-23 13_43,True,9.0,True,0.6333333333333333,False,0.0,7
+Weighted average state+EMA0.3,48,2025-11-17 00_00,True,3.0,True,0.6666666666666666,False,0.0,1
+Weighted average state+EMA0.3,49,2025-11-23 13_43,True,22.0,False,0.3,True,0.4666666666666667,2
+Weighted average state+EMA0.3,50,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Weighted average state+EMA0.3,51,2025-11-23 13_43,True,10.0,True,0.1,False,0.0,0
+Weighted average state+EMA0.3,52,2025-11-17 00_00,True,4.0,True,0.8666666666666667,False,0.0,1
+Weighted average state+EMA0.3,53,2025-11-23 13_43,True,1.0,True,0.4666666666666667,True,1.0,15
+Weighted average state+EMA0.3,54,2025-11-17 00_00,True,3.0,True,0.8666666666666667,False,0.0,2
+Weighted average state+EMA0.3,55,2025-11-23 13_43,True,1.0,True,0.7,True,0.3333333333333333,5
+Weighted average state+EMA0.3,56,2025-11-17 00_00,True,3.0,True,0.8333333333333334,False,0.0,2
+Weighted average state+EMA0.3,57,2025-11-23 13_43,True,8.0,True,0.43333333333333335,False,0.0,3
+Weighted average state+EMA0.3,58,2025-11-17 00_00,True,3.0,True,0.7666666666666667,False,0.0,1
+Weighted average state+EMA0.3,59,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,15
+Weighted average state+EMA0.3,60,2025-11-17 00_00,True,4.0,True,0.8,False,0.0,1
+Weighted average state+EMA0.3,61,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,1.0,2
+Weighted average state+EMA0.3,62,2025-11-17 00_00,True,5.0,True,0.6333333333333333,False,0.0,1
+Weighted average state+EMA0.3,63,2025-11-23 13_43,True,1.0,True,0.7666666666666667,True,0.7333333333333333,0
+Weighted average state+EMA0.3,64,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,2
+Weighted average state+EMA0.3,65,2025-11-23 13_43,True,1.0,True,0.5,True,0.7333333333333333,6
+Weighted average state+EMA0.3,66,2025-11-17 00_00,True,2.0,True,0.7333333333333333,False,0.0,2
+Weighted average state+EMA0.3,67,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.3333333333333333,5
+Weighted average state+EMA0.3,68,2025-11-17 00_00,True,2.0,True,0.8,False,0.0,2
+Weighted average state+EMA0.3,69,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,1.0,1
+Weighted average state+EMA0.3,70,2025-11-17 00_00,True,5.0,True,0.8,False,0.0,2
+Weighted average state+EMA0.3,71,2025-11-23 13_43,True,4.0,True,0.7666666666666667,False,0.0,15
+Weighted average state+EMA0.3,72,2025-11-17 00_00,True,4.0,True,0.8,False,0.0,1
+Weighted average state+EMA0.3,73,2025-11-23 13_43,True,24.0,False,0.2,True,0.3333333333333333,0
+Weighted average state+EMA0.3,74,2025-11-17 00_00,True,3.0,True,0.6,False,0.0,3
+Weighted average state+EMA0.3,75,2025-11-23 13_43,True,1.0,True,0.7,True,0.2,3
+Weighted average state+EMA0.3,76,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,1
+Weighted average state+EMA0.3,77,2025-11-23 13_43,True,1.0,True,0.7666666666666667,False,0.0,1
+Weighted average state+EMA0.3,78,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Weighted average state+EMA0.3,79,2025-11-23 13_43,True,1.0,True,0.8666666666666667,True,0.4666666666666667,4
+Weighted average state+EMA0.3,80,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,1
+Weighted average state+EMA0.3,81,2025-11-23 13_43,True,7.0,True,0.5,True,0.26666666666666666,2
+Weighted average state+EMA0.3,82,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,2
+Weighted average state+EMA0.3,83,2025-11-23 13_43,True,3.0,True,0.7,True,0.6,15
+Weighted average state+EMA0.3,84,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,1
+Weighted average state+EMA0.3,85,2025-11-23 13_43,True,5.0,True,0.5,True,0.7333333333333333,0
+Weighted average state+EMA0.3,86,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,1
+Weighted average state+EMA0.3,87,2025-11-23 13_43,True,1.0,True,0.8666666666666667,True,1.0,3
+Weighted average state+EMA0.3,88,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,2
+Weighted average state+EMA0.3,89,2025-11-23 13_43,True,2.0,True,0.7333333333333333,False,0.0,2
+Weighted average state+EMA0.3,90,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,1
+Weighted average state+EMA0.3,91,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.06666666666666667,2
+Weighted average state+EMA0.3,92,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Weighted average state+EMA0.3,93,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.06666666666666667,2
+Weighted average state+EMA0.3,94,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Weighted average state+EMA0.3,95,2025-11-23 13_43,True,5.0,True,0.4666666666666667,True,0.26666666666666666,15
+Weighted average state+EMA0.3,96,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Weighted average state+EMA0.3,97,2025-11-23 13_43,True,4.0,True,0.36666666666666664,True,0.13333333333333333,1
+Weighted average state+EMA0.3,98,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Weighted average state+EMA0.3,99,2025-11-23 13_43,True,1.0,True,0.8,True,0.7333333333333333,5
+Weighted average state+EMA0.3,100,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,2
+Weighted average state+EMA0.3,101,2025-11-23 13_43,True,4.0,True,0.7333333333333333,False,0.0,0
+Weighted average state+EMA0.3,102,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Weighted average state+EMA0.3,103,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,1.0,2
+Weighted average state+EMA0.3,104,2025-11-17 00_00,True,5.0,True,0.7666666666666667,True,0.06666666666666667,2
+Weighted average state+EMA0.3,105,2025-11-23 13_43,True,4.0,True,0.36666666666666664,False,0.0,0
+Weighted average state+EMA0.3,106,2025-11-17 00_00,True,4.0,True,0.8666666666666667,False,0.0,2
+Weighted average state+EMA0.3,107,2025-11-23 13_43,True,22.0,False,0.3,True,0.5333333333333333,2
+Weighted average state+EMA0.3,108,2025-11-17 00_00,True,2.0,True,0.8666666666666667,False,0.0,2
+Weighted average state+EMA0.3,109,2025-11-23 13_43,True,12.0,False,0.4666666666666667,False,0.0,15
+Weighted average state+EMA0.3,110,2025-11-17 00_00,True,3.0,True,0.7,False,0.0,1
+Weighted average state+EMA0.3,111,2025-11-23 13_43,True,1.0,True,0.8,False,0.0,1
+Weighted average state+EMA0.3,112,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,2
+Weighted average state+EMA0.3,113,2025-11-23 13_43,True,6.0,True,0.8333333333333334,True,0.13333333333333333,1
+Weighted average state+EMA0.3,114,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,1
+Weighted average state+EMA0.3,115,2025-11-23 13_43,True,6.0,True,0.4,True,0.3333333333333333,0
+Weighted average state+EMA0.3,116,2025-11-17 00_00,True,3.0,True,0.8,False,0.0,1
+Weighted average state+EMA0.3,117,2025-11-23 13_43,True,7.0,True,0.5666666666666667,False,0.0,1
+Weighted average state+EMA0.3,118,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,1
+Weighted average state+EMA0.3,119,2025-11-23 13_43,True,1.0,True,0.5,True,0.8,15
+Logistic regression state+EMA0.3,0,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,2
+Logistic regression state+EMA0.3,1,2025-11-23 13_43,True,8.0,True,0.4666666666666667,True,0.13333333333333333,0
+Logistic regression state+EMA0.3,2,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,1
+Logistic regression state+EMA0.3,3,2025-11-23 13_43,True,2.0,True,0.5333333333333333,True,0.06666666666666667,1
+Logistic regression state+EMA0.3,4,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,5,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,1.0,15
+Logistic regression state+EMA0.3,6,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,0
+Logistic regression state+EMA0.3,7,2025-11-23 13_43,True,3.0,True,0.23333333333333334,True,0.5333333333333333,3
+Logistic regression state+EMA0.3,8,2025-11-17 00_00,True,2.0,True,0.9666666666666667,True,0.06666666666666667,1
+Logistic regression state+EMA0.3,9,2025-11-23 13_43,True,4.0,True,0.5333333333333333,False,0.0,15
+Logistic regression state+EMA0.3,10,2025-11-17 00_00,True,6.0,True,0.7333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,11,2025-11-23 13_43,True,13.0,False,0.43333333333333335,False,0.0,1
+Logistic regression state+EMA0.3,12,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,13,2025-11-23 13_43,True,9.0,True,0.5,False,0.0,1
+Logistic regression state+EMA0.3,14,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,15,2025-11-23 13_43,True,3.0,True,0.6666666666666666,True,0.26666666666666666,0
+Logistic regression state+EMA0.3,16,2025-11-17 00_00,True,4.0,True,0.8666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,17,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,1.0,5
+Logistic regression state+EMA0.3,18,2025-11-17 00_00,True,1.0,True,0.9666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,19,2025-11-23 13_43,True,4.0,True,0.7333333333333333,True,0.6,1
+Logistic regression state+EMA0.3,20,2025-11-17 00_00,True,3.0,True,0.6,False,0.0,1
+Logistic regression state+EMA0.3,21,2025-11-23 13_43,True,9.0,True,0.3333333333333333,True,0.13333333333333333,2
+Logistic regression state+EMA0.3,22,2025-11-17 00_00,True,2.0,True,0.8666666666666667,False,0.0,2
+Logistic regression state+EMA0.3,23,2025-11-23 13_43,True,2.0,True,0.5666666666666667,True,0.4666666666666667,1
+Logistic regression state+EMA0.3,24,2025-11-17 00_00,True,5.0,True,0.8333333333333334,False,0.0,2
+Logistic regression state+EMA0.3,25,2025-11-23 13_43,True,4.0,True,0.8333333333333334,False,0.0,1
+Logistic regression state+EMA0.3,26,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,27,2025-11-23 13_43,True,11.0,False,0.23333333333333334,False,0.0,15
+Logistic regression state+EMA0.3,28,2025-11-17 00_00,True,6.0,True,0.8333333333333334,False,0.0,1
+Logistic regression state+EMA0.3,29,2025-11-23 13_43,True,4.0,True,0.7,False,0.0,1
+Logistic regression state+EMA0.3,30,2025-11-17 00_00,True,3.0,True,0.8333333333333334,False,0.0,2
+Logistic regression state+EMA0.3,31,2025-11-23 13_43,True,8.0,True,0.5,False,0.0,15
+Logistic regression state+EMA0.3,32,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,33,2025-11-23 13_43,True,5.0,True,0.5333333333333333,False,0.0,0
+Logistic regression state+EMA0.3,34,2025-11-17 00_00,True,6.0,True,0.8333333333333334,False,0.0,1
+Logistic regression state+EMA0.3,35,2025-11-23 13_43,True,1.0,True,0.6,True,1.0,1
+Logistic regression state+EMA0.3,36,2025-11-17 00_00,True,5.0,True,0.8,False,0.0,1
+Logistic regression state+EMA0.3,37,2025-11-23 13_43,True,4.0,True,0.8333333333333334,True,0.26666666666666666,0
+Logistic regression state+EMA0.3,38,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,2
+Logistic regression state+EMA0.3,39,2025-11-23 13_43,True,3.0,True,0.7333333333333333,True,0.6,15
+Logistic regression state+EMA0.3,40,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,41,2025-11-23 13_43,True,4.0,True,0.8333333333333334,False,0.0,15
+Logistic regression state+EMA0.3,42,2025-11-17 00_00,True,2.0,True,0.9666666666666667,True,0.06666666666666667,1
+Logistic regression state+EMA0.3,43,2025-11-23 13_43,True,3.0,True,0.5333333333333333,True,0.6,0
+Logistic regression state+EMA0.3,44,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,45,2025-11-23 13_43,True,12.0,False,0.36666666666666664,False,0.0,2
+Logistic regression state+EMA0.3,46,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,47,2025-11-23 13_43,True,10.0,True,0.5333333333333333,False,0.0,7
+Logistic regression state+EMA0.3,48,2025-11-17 00_00,True,4.0,True,0.7,False,0.0,1
+Logistic regression state+EMA0.3,49,2025-11-23 13_43,True,23.0,False,0.26666666666666666,True,0.4666666666666667,2
+Logistic regression state+EMA0.3,50,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,51,2025-11-23 13_43,True,30.0,False,0.03333333333333333,False,0.0,0
+Logistic regression state+EMA0.3,52,2025-11-17 00_00,True,4.0,True,0.8666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,53,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,1.0,15
+Logistic regression state+EMA0.3,54,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,2
+Logistic regression state+EMA0.3,55,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.2,1
+Logistic regression state+EMA0.3,56,2025-11-17 00_00,True,3.0,True,0.8666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,57,2025-11-23 13_43,True,9.0,True,0.3,False,0.0,2
+Logistic regression state+EMA0.3,58,2025-11-17 00_00,True,4.0,True,0.7666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,59,2025-11-23 13_43,True,24.0,False,0.23333333333333334,False,0.0,15
+Logistic regression state+EMA0.3,60,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,1
+Logistic regression state+EMA0.3,61,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,1.0,0
+Logistic regression state+EMA0.3,62,2025-11-17 00_00,True,5.0,True,0.7,False,0.0,0
+Logistic regression state+EMA0.3,63,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.7333333333333333,0
+Logistic regression state+EMA0.3,64,2025-11-17 00_00,True,3.0,True,0.8666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,65,2025-11-23 13_43,True,1.0,True,0.43333333333333335,True,0.6,2
+Logistic regression state+EMA0.3,66,2025-11-17 00_00,True,3.0,True,0.7333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,67,2025-11-23 13_43,True,2.0,True,0.4666666666666667,True,0.26666666666666666,4
+Logistic regression state+EMA0.3,68,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,2
+Logistic regression state+EMA0.3,69,2025-11-23 13_43,True,1.0,True,0.7,True,1.0,1
+Logistic regression state+EMA0.3,70,2025-11-17 00_00,True,5.0,True,0.8333333333333334,False,0.0,1
+Logistic regression state+EMA0.3,71,2025-11-23 13_43,True,6.0,True,0.5666666666666667,False,0.0,15
+Logistic regression state+EMA0.3,72,2025-11-17 00_00,True,5.0,True,0.8,False,0.0,1
+Logistic regression state+EMA0.3,73,2025-11-23 13_43,True,24.0,False,0.16666666666666666,True,0.26666666666666666,0
+Logistic regression state+EMA0.3,74,2025-11-17 00_00,True,3.0,True,0.5666666666666667,False,0.0,3
+Logistic regression state+EMA0.3,75,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.3333333333333333,2
+Logistic regression state+EMA0.3,76,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,77,2025-11-23 13_43,True,2.0,True,0.43333333333333335,False,0.0,0
+Logistic regression state+EMA0.3,78,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,79,2025-11-23 13_43,True,1.0,True,0.8333333333333334,True,0.4666666666666667,2
+Logistic regression state+EMA0.3,80,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,81,2025-11-23 13_43,True,7.0,True,0.4,True,0.26666666666666666,1
+Logistic regression state+EMA0.3,82,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,83,2025-11-23 13_43,True,5.0,True,0.5333333333333333,True,0.6,15
+Logistic regression state+EMA0.3,84,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,1
+Logistic regression state+EMA0.3,85,2025-11-23 13_43,True,6.0,True,0.36666666666666664,True,0.6,0
+Logistic regression state+EMA0.3,86,2025-11-17 00_00,True,2.0,True,0.9,True,0.06666666666666667,1
+Logistic regression state+EMA0.3,87,2025-11-23 13_43,True,1.0,True,0.8,True,1.0,3
+Logistic regression state+EMA0.3,88,2025-11-17 00_00,True,5.0,True,0.8,False,0.0,2
+Logistic regression state+EMA0.3,89,2025-11-23 13_43,True,3.0,True,0.6333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,90,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,91,2025-11-23 13_43,True,1.0,True,0.6,True,0.13333333333333333,1
+Logistic regression state+EMA0.3,92,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Logistic regression state+EMA0.3,93,2025-11-23 13_43,True,12.0,False,0.5,True,0.06666666666666667,1
+Logistic regression state+EMA0.3,94,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,95,2025-11-23 13_43,True,5.0,True,0.43333333333333335,True,0.13333333333333333,15
+Logistic regression state+EMA0.3,96,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Logistic regression state+EMA0.3,97,2025-11-23 13_43,True,5.0,True,0.3,True,0.13333333333333333,0
+Logistic regression state+EMA0.3,98,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,99,2025-11-23 13_43,True,1.0,True,0.6,True,0.6,0
+Logistic regression state+EMA0.3,100,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,101,2025-11-23 13_43,True,16.0,False,0.43333333333333335,False,0.0,0
+Logistic regression state+EMA0.3,102,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,103,2025-11-23 13_43,True,1.0,True,0.6,True,1.0,1
+Logistic regression state+EMA0.3,104,2025-11-17 00_00,True,5.0,True,0.8,True,0.13333333333333333,1
+Logistic regression state+EMA0.3,105,2025-11-23 13_43,True,5.0,True,0.26666666666666666,False,0.0,0
+Logistic regression state+EMA0.3,106,2025-11-17 00_00,True,5.0,True,0.8666666666666667,False,0.0,2
+Logistic regression state+EMA0.3,107,2025-11-23 13_43,True,2.0,True,0.3,True,0.4666666666666667,1
+Logistic regression state+EMA0.3,108,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,109,2025-11-23 13_43,True,16.0,False,0.3,False,0.0,15
+Logistic regression state+EMA0.3,110,2025-11-17 00_00,True,3.0,True,0.7,False,0.0,1
+Logistic regression state+EMA0.3,111,2025-11-23 13_43,True,1.0,True,0.7333333333333333,False,0.0,0
+Logistic regression state+EMA0.3,112,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,1
+Logistic regression state+EMA0.3,113,2025-11-23 13_43,True,7.0,True,0.7333333333333333,True,0.3333333333333333,1
+Logistic regression state+EMA0.3,114,2025-11-17 00_00,True,4.0,True,0.8333333333333334,False,0.0,1
+Logistic regression state+EMA0.3,115,2025-11-23 13_43,True,8.0,True,0.2,True,0.2,0
+Logistic regression state+EMA0.3,116,2025-11-17 00_00,True,3.0,True,0.8666666666666667,False,0.0,0
+Logistic regression state+EMA0.3,117,2025-11-23 13_43,True,8.0,True,0.5,False,0.0,1
+Logistic regression state+EMA0.3,118,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,1
+Logistic regression state+EMA0.3,119,2025-11-23 13_43,True,1.0,True,0.4,True,0.8,15
+Decision tree (depth 3) state+EMA0.3,0,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,1,2025-11-23 13_43,True,29.0,False,0.06666666666666667,True,0.13333333333333333,0
+Decision tree (depth 3) state+EMA0.3,2,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,3,2025-11-23 13_43,True,26.0,False,0.16666666666666666,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,4,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,5,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.5333333333333333,5
+Decision tree (depth 3) state+EMA0.3,6,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,4
+Decision tree (depth 3) state+EMA0.3,7,2025-11-23 13_43,False,,False,0.0,True,0.4666666666666667,0
+Decision tree (depth 3) state+EMA0.3,8,2025-11-17 00_00,True,2.0,True,0.9666666666666667,True,0.13333333333333333,2
+Decision tree (depth 3) state+EMA0.3,9,2025-11-23 13_43,True,24.0,False,0.16666666666666666,False,0.0,10
+Decision tree (depth 3) state+EMA0.3,10,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,11,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,12,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,13,2025-11-23 13_43,True,15.0,False,0.13333333333333333,True,0.06666666666666667,1
+Decision tree (depth 3) state+EMA0.3,14,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,15,2025-11-23 13_43,True,5.0,True,0.2,True,0.13333333333333333,0
+Decision tree (depth 3) state+EMA0.3,16,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,17,2025-11-23 13_43,True,1.0,True,0.13333333333333333,True,1.0,0
+Decision tree (depth 3) state+EMA0.3,18,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,19,2025-11-23 13_43,True,5.0,True,0.4666666666666667,True,0.5333333333333333,0
+Decision tree (depth 3) state+EMA0.3,20,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,21,2025-11-23 13_43,False,,False,0.0,True,0.13333333333333333,0
+Decision tree (depth 3) state+EMA0.3,22,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,23,2025-11-23 13_43,True,18.0,False,0.43333333333333335,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,24,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,25,2025-11-23 13_43,True,5.0,True,0.5,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,26,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,27,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,28,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,29,2025-11-23 13_43,True,16.0,False,0.36666666666666664,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,30,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,31,2025-11-23 13_43,True,10.0,True,0.4,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,32,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,33,2025-11-23 13_43,True,7.0,True,0.4,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,34,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,35,2025-11-23 13_43,True,1.0,True,0.4,True,1.0,0
+Decision tree (depth 3) state+EMA0.3,36,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,37,2025-11-23 13_43,True,6.0,True,0.5333333333333333,True,0.3333333333333333,0
+Decision tree (depth 3) state+EMA0.3,38,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,39,2025-11-23 13_43,True,15.0,False,0.26666666666666666,True,0.13333333333333333,6
+Decision tree (depth 3) state+EMA0.3,40,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,41,2025-11-23 13_43,True,14.0,False,0.36666666666666664,False,0.0,15
+Decision tree (depth 3) state+EMA0.3,42,2025-11-17 00_00,True,2.0,True,0.9666666666666667,True,0.13333333333333333,1
+Decision tree (depth 3) state+EMA0.3,43,2025-11-23 13_43,True,10.0,True,0.06666666666666667,True,0.3333333333333333,0
+Decision tree (depth 3) state+EMA0.3,44,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,4
+Decision tree (depth 3) state+EMA0.3,45,2025-11-23 13_43,True,25.0,False,0.2,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,46,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,47,2025-11-23 13_43,True,15.0,False,0.3,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,48,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,49,2025-11-23 13_43,True,25.0,False,0.2,True,0.4,0
+Decision tree (depth 3) state+EMA0.3,50,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,51,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,52,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,53,2025-11-23 13_43,True,26.0,False,0.16666666666666666,True,0.9333333333333333,0
+Decision tree (depth 3) state+EMA0.3,54,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,55,2025-11-23 13_43,True,1.0,True,0.4666666666666667,True,0.2,0
+Decision tree (depth 3) state+EMA0.3,56,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,57,2025-11-23 13_43,True,25.0,False,0.2,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,58,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,59,2025-11-23 13_43,False,,False,0.0,False,0.0,15
+Decision tree (depth 3) state+EMA0.3,60,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,61,2025-11-23 13_43,True,13.0,False,0.13333333333333333,True,0.8,0
+Decision tree (depth 3) state+EMA0.3,62,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,63,2025-11-23 13_43,True,12.0,False,0.23333333333333334,True,0.6666666666666666,0
+Decision tree (depth 3) state+EMA0.3,64,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,65,2025-11-23 13_43,True,2.0,True,0.3333333333333333,True,0.5333333333333333,0
+Decision tree (depth 3) state+EMA0.3,66,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,67,2025-11-23 13_43,True,25.0,False,0.2,False,0.0,4
+Decision tree (depth 3) state+EMA0.3,68,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,69,2025-11-23 13_43,False,,False,0.0,True,1.0,0
+Decision tree (depth 3) state+EMA0.3,70,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,71,2025-11-23 13_43,True,8.0,True,0.2,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,72,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,73,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,74,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,4
+Decision tree (depth 3) state+EMA0.3,75,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.3333333333333333,1
+Decision tree (depth 3) state+EMA0.3,76,2025-11-17 00_00,True,1.0,True,0.9333333333333333,False,0.0,4
+Decision tree (depth 3) state+EMA0.3,77,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,78,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,4
+Decision tree (depth 3) state+EMA0.3,79,2025-11-23 13_43,True,3.0,True,0.5333333333333333,True,0.4,1
+Decision tree (depth 3) state+EMA0.3,80,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,81,2025-11-23 13_43,True,9.0,True,0.26666666666666666,True,0.13333333333333333,0
+Decision tree (depth 3) state+EMA0.3,82,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,83,2025-11-23 13_43,True,25.0,False,0.2,True,0.6,9
+Decision tree (depth 3) state+EMA0.3,84,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,85,2025-11-23 13_43,True,19.0,False,0.2,True,0.5333333333333333,0
+Decision tree (depth 3) state+EMA0.3,86,2025-11-17 00_00,True,1.0,True,1.0,True,0.13333333333333333,2
+Decision tree (depth 3) state+EMA0.3,87,2025-11-23 13_43,True,5.0,True,0.5,True,0.4666666666666667,3
+Decision tree (depth 3) state+EMA0.3,88,2025-11-17 00_00,True,2.0,True,0.9,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,89,2025-11-23 13_43,True,17.0,False,0.36666666666666664,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,90,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,91,2025-11-23 13_43,True,5.0,True,0.36666666666666664,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,92,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,93,2025-11-23 13_43,True,23.0,False,0.26666666666666666,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,94,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,95,2025-11-23 13_43,True,25.0,False,0.2,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,96,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,97,2025-11-23 13_43,False,,False,0.0,True,0.13333333333333333,0
+Decision tree (depth 3) state+EMA0.3,98,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,99,2025-11-23 13_43,True,4.0,True,0.3333333333333333,True,0.5333333333333333,0
+Decision tree (depth 3) state+EMA0.3,100,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,101,2025-11-23 13_43,True,21.0,False,0.23333333333333334,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,102,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,103,2025-11-23 13_43,True,4.0,True,0.4,True,0.6666666666666666,0
+Decision tree (depth 3) state+EMA0.3,104,2025-11-17 00_00,True,4.0,True,0.9,True,0.2,2
+Decision tree (depth 3) state+EMA0.3,105,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,106,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,107,2025-11-23 13_43,True,25.0,False,0.2,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,108,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,109,2025-11-23 13_43,True,26.0,False,0.16666666666666666,False,0.0,11
+Decision tree (depth 3) state+EMA0.3,110,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,111,2025-11-23 13_43,True,2.0,True,0.3,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,112,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,2
+Decision tree (depth 3) state+EMA0.3,113,2025-11-23 13_43,True,29.0,False,0.06666666666666667,True,0.2,0
+Decision tree (depth 3) state+EMA0.3,114,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,3
+Decision tree (depth 3) state+EMA0.3,115,2025-11-23 13_43,True,10.0,True,0.1,True,0.06666666666666667,0
+Decision tree (depth 3) state+EMA0.3,116,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,117,2025-11-23 13_43,True,10.0,True,0.13333333333333333,False,0.0,0
+Decision tree (depth 3) state+EMA0.3,118,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,1
+Decision tree (depth 3) state+EMA0.3,119,2025-11-23 13_43,True,1.0,True,0.3,True,0.4666666666666667,1
+Average (w=0.5) + hysteresis,0,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,1,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,2,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,3,2025-11-23 13_43,True,9.0,True,0.5333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,4,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,5,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,0.5333333333333333,15
+Average (w=0.5) + hysteresis,6,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,7,2025-11-23 13_43,True,9.0,True,0.1,False,0.0,0
+Average (w=0.5) + hysteresis,8,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,9,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,15
+Average (w=0.5) + hysteresis,10,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,11,2025-11-23 13_43,True,12.0,False,0.5666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,12,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,13,2025-11-23 13_43,True,7.0,True,0.5666666666666667,False,0.0,1
+Average (w=0.5) + hysteresis,14,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,15,2025-11-23 13_43,True,3.0,True,0.5666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,16,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,17,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,1.0,6
+Average (w=0.5) + hysteresis,18,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,19,2025-11-23 13_43,True,4.0,True,0.6333333333333333,True,0.8,0
+Average (w=0.5) + hysteresis,20,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,21,2025-11-23 13_43,True,24.0,False,0.23333333333333334,False,0.0,2
+Average (w=0.5) + hysteresis,22,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,23,2025-11-23 13_43,True,18.0,False,0.43333333333333335,False,0.0,0
+Average (w=0.5) + hysteresis,24,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,0
+Average (w=0.5) + hysteresis,25,2025-11-23 13_43,True,2.0,True,0.8333333333333334,False,0.0,0
+Average (w=0.5) + hysteresis,26,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,27,2025-11-23 13_43,True,1.0,True,0.23333333333333334,False,0.0,15
+Average (w=0.5) + hysteresis,28,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,29,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,30,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,31,2025-11-23 13_43,True,8.0,True,0.4666666666666667,False,0.0,15
+Average (w=0.5) + hysteresis,32,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,33,2025-11-23 13_43,True,5.0,True,0.6,False,0.0,0
+Average (w=0.5) + hysteresis,34,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,35,2025-11-23 13_43,True,1.0,True,0.7,True,0.8666666666666667,0
+Average (w=0.5) + hysteresis,36,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,0
+Average (w=0.5) + hysteresis,37,2025-11-23 13_43,True,2.0,True,0.6333333333333333,True,0.26666666666666666,0
+Average (w=0.5) + hysteresis,38,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,39,2025-11-23 13_43,True,13.0,False,0.6,False,0.0,15
+Average (w=0.5) + hysteresis,40,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,41,2025-11-23 13_43,True,13.0,False,0.5333333333333333,False,0.0,15
+Average (w=0.5) + hysteresis,42,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,43,2025-11-23 13_43,True,1.0,True,0.4,False,0.0,0
+Average (w=0.5) + hysteresis,44,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,45,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,2
+Average (w=0.5) + hysteresis,46,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,47,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,7
+Average (w=0.5) + hysteresis,48,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,49,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,50,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,51,2025-11-23 13_43,True,1.0,True,0.03333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,52,2025-11-17 00_00,True,3.0,True,0.9,False,0.0,0
+Average (w=0.5) + hysteresis,53,2025-11-23 13_43,True,1.0,True,0.4666666666666667,True,0.8666666666666667,15
+Average (w=0.5) + hysteresis,54,2025-11-17 00_00,True,2.0,True,0.9333333333333333,False,0.0,1
+Average (w=0.5) + hysteresis,55,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,0.4,0
+Average (w=0.5) + hysteresis,56,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,57,2025-11-23 13_43,True,9.0,True,0.4,False,0.0,2
+Average (w=0.5) + hysteresis,58,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,59,2025-11-23 13_43,True,21.0,False,0.3333333333333333,False,0.0,15
+Average (w=0.5) + hysteresis,60,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,61,2025-11-23 13_43,True,1.0,True,0.5666666666666667,True,0.9333333333333333,2
+Average (w=0.5) + hysteresis,62,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,0
+Average (w=0.5) + hysteresis,63,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,0.7333333333333333,0
+Average (w=0.5) + hysteresis,64,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,65,2025-11-23 13_43,True,1.0,True,0.5666666666666667,True,0.8,2
+Average (w=0.5) + hysteresis,66,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,67,2025-11-23 13_43,True,11.0,False,0.5,False,0.0,4
+Average (w=0.5) + hysteresis,68,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,69,2025-11-23 13_43,True,1.0,True,0.7666666666666667,True,0.9333333333333333,1
+Average (w=0.5) + hysteresis,70,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,71,2025-11-23 13_43,True,6.0,True,0.36666666666666664,False,0.0,0
+Average (w=0.5) + hysteresis,72,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,73,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) + hysteresis,74,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,75,2025-11-23 13_43,True,6.0,True,0.5,False,0.0,2
+Average (w=0.5) + hysteresis,76,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,77,2025-11-23 13_43,True,1.0,True,0.23333333333333334,False,0.0,0
+Average (w=0.5) + hysteresis,78,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,79,2025-11-23 13_43,True,2.0,True,0.7333333333333333,True,0.4666666666666667,6
+Average (w=0.5) + hysteresis,80,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,81,2025-11-23 13_43,True,7.0,True,0.4666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,82,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,83,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.6,15
+Average (w=0.5) + hysteresis,84,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,85,2025-11-23 13_43,True,4.0,True,0.5,True,0.8,0
+Average (w=0.5) + hysteresis,86,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,87,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,1.0,3
+Average (w=0.5) + hysteresis,88,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,89,2025-11-23 13_43,True,1.0,True,0.6666666666666666,False,0.0,0
+Average (w=0.5) + hysteresis,90,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,91,2025-11-23 13_43,True,4.0,True,0.5666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,92,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,93,2025-11-23 13_43,True,1.0,True,0.36666666666666664,False,0.0,0
+Average (w=0.5) + hysteresis,94,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,95,2025-11-23 13_43,True,22.0,False,0.3,True,0.06666666666666667,15
+Average (w=0.5) + hysteresis,96,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,1
+Average (w=0.5) + hysteresis,97,2025-11-23 13_43,True,29.0,False,0.06666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,98,2025-11-17 00_00,True,3.0,True,0.9333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,99,2025-11-23 13_43,True,1.0,True,0.7666666666666667,True,0.8,7
+Average (w=0.5) + hysteresis,100,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,101,2025-11-23 13_43,True,3.0,True,0.6333333333333333,False,0.0,0
+Average (w=0.5) + hysteresis,102,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,103,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,1.0,0
+Average (w=0.5) + hysteresis,104,2025-11-17 00_00,True,4.0,True,0.9,False,0.0,0
+Average (w=0.5) + hysteresis,105,2025-11-23 13_43,False,,False,0.0,False,0.0,0
+Average (w=0.5) + hysteresis,106,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,1
+Average (w=0.5) + hysteresis,107,2025-11-23 13_43,True,22.0,False,0.3,False,0.0,0
+Average (w=0.5) + hysteresis,108,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,109,2025-11-23 13_43,True,11.0,False,0.5,False,0.0,15
+Average (w=0.5) + hysteresis,110,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,111,2025-11-23 13_43,True,1.0,True,0.36666666666666664,False,0.0,7
+Average (w=0.5) + hysteresis,112,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,113,2025-11-23 13_43,True,5.0,True,0.8666666666666667,False,0.0,1
+Average (w=0.5) + hysteresis,114,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,115,2025-11-23 13_43,True,8.0,True,0.3333333333333333,True,0.13333333333333333,0
+Average (w=0.5) + hysteresis,116,2025-11-17 00_00,True,2.0,True,0.9666666666666667,False,0.0,0
+Average (w=0.5) + hysteresis,117,2025-11-23 13_43,True,8.0,True,0.43333333333333335,False,0.0,1
+Average (w=0.5) + hysteresis,118,2025-11-17 00_00,True,1.0,True,1.0,False,0.0,0
+Average (w=0.5) + hysteresis,119,2025-11-23 13_43,True,1.0,True,0.5,True,0.5333333333333333,15
+Logistic regression + hysteresis,0,2025-11-17 00_00,True,1.0,True,0.8,True,0.06666666666666667,0
+Logistic regression + hysteresis,1,2025-11-23 13_43,True,6.0,True,0.5666666666666667,False,0.0,0
+Logistic regression + hysteresis,2,2025-11-17 00_00,True,3.0,True,0.7,True,0.2,0
+Logistic regression + hysteresis,3,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,0.06666666666666667,0
+Logistic regression + hysteresis,4,2025-11-17 00_00,True,3.0,True,0.7333333333333333,True,0.2,0
+Logistic regression + hysteresis,5,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,0.5333333333333333,15
+Logistic regression + hysteresis,6,2025-11-17 00_00,True,2.0,True,0.8333333333333334,True,0.06666666666666667,0
+Logistic regression + hysteresis,7,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.2,2
+Logistic regression + hysteresis,8,2025-11-17 00_00,True,1.0,True,0.8,True,0.26666666666666666,0
+Logistic regression + hysteresis,9,2025-11-23 13_43,True,21.0,False,0.26666666666666666,True,0.13333333333333333,15
+Logistic regression + hysteresis,10,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.13333333333333333,0
+Logistic regression + hysteresis,11,2025-11-23 13_43,True,11.0,False,0.5666666666666667,False,0.0,0
+Logistic regression + hysteresis,12,2025-11-17 00_00,True,1.0,True,0.9,False,0.0,0
+Logistic regression + hysteresis,13,2025-11-23 13_43,True,7.0,True,0.5666666666666667,False,0.0,0
+Logistic regression + hysteresis,14,2025-11-17 00_00,True,2.0,True,0.9,True,0.13333333333333333,0
+Logistic regression + hysteresis,15,2025-11-23 13_43,True,3.0,True,0.6,True,0.2,0
+Logistic regression + hysteresis,16,2025-11-17 00_00,True,2.0,True,0.8333333333333334,False,0.0,0
+Logistic regression + hysteresis,17,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,1.0,5
+Logistic regression + hysteresis,18,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.26666666666666666,0
+Logistic regression + hysteresis,19,2025-11-23 13_43,True,4.0,True,0.7666666666666667,True,0.4,0
+Logistic regression + hysteresis,20,2025-11-17 00_00,True,1.0,True,0.5666666666666667,False,0.0,0
+Logistic regression + hysteresis,21,2025-11-23 13_43,True,7.0,True,0.4,False,0.0,1
+Logistic regression + hysteresis,22,2025-11-17 00_00,True,1.0,True,0.7333333333333333,True,0.2,0
+Logistic regression + hysteresis,23,2025-11-23 13_43,True,15.0,False,0.5333333333333333,False,0.0,0
+Logistic regression + hysteresis,24,2025-11-17 00_00,True,4.0,True,0.6,True,0.06666666666666667,0
+Logistic regression + hysteresis,25,2025-11-23 13_43,True,2.0,True,0.8333333333333334,False,0.0,0
+Logistic regression + hysteresis,26,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.13333333333333333,0
+Logistic regression + hysteresis,27,2025-11-23 13_43,True,1.0,True,0.26666666666666666,False,0.0,15
+Logistic regression + hysteresis,28,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Logistic regression + hysteresis,29,2025-11-23 13_43,True,11.0,False,0.5666666666666667,True,0.13333333333333333,0
+Logistic regression + hysteresis,30,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.13333333333333333,0
+Logistic regression + hysteresis,31,2025-11-23 13_43,True,8.0,True,0.5666666666666667,True,0.06666666666666667,0
+Logistic regression + hysteresis,32,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.2,0
+Logistic regression + hysteresis,33,2025-11-23 13_43,True,5.0,True,0.5666666666666667,False,0.0,0
+Logistic regression + hysteresis,34,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.06666666666666667,0
+Logistic regression + hysteresis,35,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,1.0,0
+Logistic regression + hysteresis,36,2025-11-17 00_00,True,4.0,True,0.6333333333333333,True,0.26666666666666666,0
+Logistic regression + hysteresis,37,2025-11-23 13_43,True,2.0,True,0.8666666666666667,True,0.13333333333333333,0
+Logistic regression + hysteresis,38,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.2,0
+Logistic regression + hysteresis,39,2025-11-23 13_43,True,11.0,False,0.6,True,0.6,15
+Logistic regression + hysteresis,40,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.06666666666666667,0
+Logistic regression + hysteresis,41,2025-11-23 13_43,True,4.0,True,0.7,True,0.06666666666666667,15
+Logistic regression + hysteresis,42,2025-11-17 00_00,True,1.0,True,0.9,True,0.26666666666666666,0
+Logistic regression + hysteresis,43,2025-11-23 13_43,True,1.0,True,0.5333333333333333,True,0.2,0
+Logistic regression + hysteresis,44,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.26666666666666666,0
+Logistic regression + hysteresis,45,2025-11-23 13_43,True,11.0,False,0.43333333333333335,False,0.0,0
+Logistic regression + hysteresis,46,2025-11-17 00_00,True,2.0,True,0.8,True,0.13333333333333333,0
+Logistic regression + hysteresis,47,2025-11-23 13_43,True,8.0,True,0.6,False,0.0,0
+Logistic regression + hysteresis,48,2025-11-17 00_00,True,1.0,True,0.6,True,0.13333333333333333,0
+Logistic regression + hysteresis,49,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.2,0
+Logistic regression + hysteresis,50,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.26666666666666666,0
+Logistic regression + hysteresis,51,2025-11-23 13_43,True,1.0,True,0.1,False,0.0,0
+Logistic regression + hysteresis,52,2025-11-17 00_00,True,3.0,True,0.7333333333333333,True,0.2,0
+Logistic regression + hysteresis,53,2025-11-23 13_43,True,1.0,True,0.43333333333333335,True,0.9333333333333333,15
+Logistic regression + hysteresis,54,2025-11-17 00_00,True,2.0,True,0.7333333333333333,False,0.0,1
+Logistic regression + hysteresis,55,2025-11-23 13_43,True,1.0,True,0.5666666666666667,True,0.26666666666666666,0
+Logistic regression + hysteresis,56,2025-11-17 00_00,True,2.0,True,0.7666666666666667,True,0.2,0
+Logistic regression + hysteresis,57,2025-11-23 13_43,True,9.0,True,0.4,False,0.0,0
+Logistic regression + hysteresis,58,2025-11-17 00_00,True,1.0,True,0.7,True,0.13333333333333333,0
+Logistic regression + hysteresis,59,2025-11-23 13_43,True,21.0,False,0.23333333333333334,False,0.0,15
+Logistic regression + hysteresis,60,2025-11-17 00_00,True,3.0,True,0.6666666666666666,True,0.06666666666666667,0
+Logistic regression + hysteresis,61,2025-11-23 13_43,True,1.0,True,0.6666666666666666,True,1.0,0
+Logistic regression + hysteresis,62,2025-11-17 00_00,True,4.0,True,0.5333333333333333,True,0.13333333333333333,0
+Logistic regression + hysteresis,63,2025-11-23 13_43,True,1.0,True,0.7,True,0.7333333333333333,0
+Logistic regression + hysteresis,64,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Logistic regression + hysteresis,65,2025-11-23 13_43,True,21.0,False,0.3333333333333333,True,0.4,0
+Logistic regression + hysteresis,66,2025-11-17 00_00,True,1.0,True,0.6666666666666666,False,0.0,0
+Logistic regression + hysteresis,67,2025-11-23 13_43,True,11.0,False,0.5333333333333333,False,0.0,2
+Logistic regression + hysteresis,68,2025-11-17 00_00,True,1.0,True,0.6666666666666666,True,0.13333333333333333,0
+Logistic regression + hysteresis,69,2025-11-23 13_43,True,8.0,True,0.5,True,0.9333333333333333,0
+Logistic regression + hysteresis,70,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Logistic regression + hysteresis,71,2025-11-23 13_43,True,6.0,True,0.5333333333333333,False,0.0,15
+Logistic regression + hysteresis,72,2025-11-17 00_00,True,3.0,True,0.6666666666666666,False,0.0,0
+Logistic regression + hysteresis,73,2025-11-23 13_43,True,23.0,False,0.13333333333333333,False,0.0,0
+Logistic regression + hysteresis,74,2025-11-17 00_00,True,1.0,True,0.6,False,0.0,0
+Logistic regression + hysteresis,75,2025-11-23 13_43,True,6.0,True,0.5,True,0.2,1
+Logistic regression + hysteresis,76,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.2,0
+Logistic regression + hysteresis,77,2025-11-23 13_43,True,1.0,True,0.3333333333333333,True,0.13333333333333333,0
+Logistic regression + hysteresis,78,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.2,0
+Logistic regression + hysteresis,79,2025-11-23 13_43,True,2.0,True,0.6333333333333333,True,0.4666666666666667,0
+Logistic regression + hysteresis,80,2025-11-17 00_00,True,1.0,True,0.8333333333333334,True,0.26666666666666666,0
+Logistic regression + hysteresis,81,2025-11-23 13_43,True,1.0,True,0.5,True,0.2,0
+Logistic regression + hysteresis,82,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Logistic regression + hysteresis,83,2025-11-23 13_43,True,13.0,False,0.4666666666666667,True,0.26666666666666666,15
+Logistic regression + hysteresis,84,2025-11-17 00_00,True,3.0,True,0.7333333333333333,False,0.0,0
+Logistic regression + hysteresis,85,2025-11-23 13_43,True,4.0,True,0.4,True,0.4,0
+Logistic regression + hysteresis,86,2025-11-17 00_00,True,1.0,True,0.8,True,0.26666666666666666,0
+Logistic regression + hysteresis,87,2025-11-23 13_43,True,1.0,True,0.8,True,1.0,0
+Logistic regression + hysteresis,88,2025-11-17 00_00,True,1.0,True,0.7333333333333333,False,0.0,0
+Logistic regression + hysteresis,89,2025-11-23 13_43,True,1.0,True,0.7666666666666667,False,0.0,0
+Logistic regression + hysteresis,90,2025-11-17 00_00,True,1.0,True,0.8,True,0.13333333333333333,0
+Logistic regression + hysteresis,91,2025-11-23 13_43,True,1.0,True,0.6333333333333333,True,0.06666666666666667,0
+Logistic regression + hysteresis,92,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.13333333333333333,0
+Logistic regression + hysteresis,93,2025-11-23 13_43,True,1.0,True,0.36666666666666664,True,0.13333333333333333,0
+Logistic regression + hysteresis,94,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Logistic regression + hysteresis,95,2025-11-23 13_43,True,5.0,True,0.4666666666666667,True,0.06666666666666667,15
+Logistic regression + hysteresis,96,2025-11-17 00_00,True,2.0,True,0.8666666666666667,False,0.0,1
+Logistic regression + hysteresis,97,2025-11-23 13_43,True,22.0,False,0.16666666666666666,False,0.0,0
+Logistic regression + hysteresis,98,2025-11-17 00_00,True,3.0,True,0.7666666666666667,True,0.26666666666666666,0
+Logistic regression + hysteresis,99,2025-11-23 13_43,True,1.0,True,0.7,True,0.4,0
+Logistic regression + hysteresis,100,2025-11-17 00_00,True,1.0,True,0.7666666666666667,True,0.2,0
+Logistic regression + hysteresis,101,2025-11-23 13_43,True,3.0,True,0.5666666666666667,False,0.0,0
+Logistic regression + hysteresis,102,2025-11-17 00_00,True,1.0,True,0.8333333333333334,False,0.0,0
+Logistic regression + hysteresis,103,2025-11-23 13_43,True,3.0,True,0.5666666666666667,True,1.0,0
+Logistic regression + hysteresis,104,2025-11-17 00_00,True,4.0,True,0.6666666666666666,True,0.2,0
+Logistic regression + hysteresis,105,2025-11-23 13_43,True,24.0,False,0.13333333333333333,False,0.0,0
+Logistic regression + hysteresis,106,2025-11-17 00_00,True,1.0,True,0.8,True,0.13333333333333333,1
+Logistic regression + hysteresis,107,2025-11-23 13_43,True,21.0,False,0.3,False,0.0,0
+Logistic regression + hysteresis,108,2025-11-17 00_00,True,1.0,True,0.7,True,0.13333333333333333,0
+Logistic regression + hysteresis,109,2025-11-23 13_43,True,11.0,False,0.4666666666666667,False,0.0,15
+Logistic regression + hysteresis,110,2025-11-17 00_00,True,2.0,True,0.6333333333333333,True,0.13333333333333333,0
+Logistic regression + hysteresis,111,2025-11-23 13_43,True,1.0,True,0.7333333333333333,True,0.06666666666666667,0
+Logistic regression + hysteresis,112,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Logistic regression + hysteresis,113,2025-11-23 13_43,True,5.0,True,0.3333333333333333,True,0.13333333333333333,1
+Logistic regression + hysteresis,114,2025-11-17 00_00,True,1.0,True,0.8,False,0.0,0
+Logistic regression + hysteresis,115,2025-11-23 13_43,True,8.0,True,0.26666666666666666,True,0.13333333333333333,0
+Logistic regression + hysteresis,116,2025-11-17 00_00,True,2.0,True,0.6666666666666666,True,0.2,0
+Logistic regression + hysteresis,117,2025-11-23 13_43,True,8.0,True,0.5,False,0.0,0
+Logistic regression + hysteresis,118,2025-11-17 00_00,True,1.0,True,0.8666666666666667,True,0.06666666666666667,0
+Logistic regression + hysteresis,119,2025-11-23 13_43,True,1.0,True,0.5,True,0.5333333333333333,15

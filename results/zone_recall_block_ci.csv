@@ -1,0 +1,10 @@
+system,zone,recall,lo,hi
+video,1-2meters,0.619,0.5023,0.7203
+video,2-3meters,0.3498,0.2088,0.4956
+video,3-5meters,0.3245,0.2198,0.4351
+audio,1-2meters,0.75,0.5939,0.8926
+audio,2-3meters,0.5856,0.3765,0.7905
+audio,3-5meters,0.5245,0.3175,0.7396
+fused,1-2meters,0.6389,0.4965,0.7704
+fused,2-3meters,0.4373,0.3113,0.5696
+fused,3-5meters,0.3245,0.2013,0.4526
