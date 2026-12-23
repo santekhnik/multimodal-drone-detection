@@ -6,5 +6,5 @@ scenario,y_crisp_per_cycle,first_cycle_above_lambda_plus_0.01
 tracking both -> camera lost,0.833 0.833 0.833 0.819 0.817 0.817 0.817,1
 tracking both -> mic lost,0.833 0.833 0.833 0.819 0.817 0.817 0.817,1
 tracking -> drone gone (both 0),0.833 0.833 0.833 0.181 0.183 0.183 0.183,1
-"audio high, video present but 0 (old behaviour)",0.167 0.389 0.488 0.5 0.5,none
+"audio high, video available but without a box",0.167 0.389 0.488 0.5 0.5,none
 single audio glitch then silence,0.5 0.167 0.181 0.183,none
