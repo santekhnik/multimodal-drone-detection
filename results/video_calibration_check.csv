@@ -1,0 +1,4 @@
+calibration,config,precision,recall,FPR
+leave-one-session-out,Average,0.7989,0.5654,0.1382
+leave-one-session-out,Fuzzy warning,0.7953,0.5628,0.1407
+leave-one-session-out,Fuzzy alarm,0.8453,0.4692,0.0834

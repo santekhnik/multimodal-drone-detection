@@ -1,0 +1,8 @@
+config,precision,recall,recall_lo,recall_hi,FPR,FPR_lo,FPR_hi
+"Fuzzy, static (reset per pair), alarm",0.8862,0.3795,0.2939,0.4636,0.0473,0.0145,0.0888
+"Fuzzy with state, alarm",0.8736,0.6205,0.5142,0.7194,0.0872,0.0373,0.1519
+"Fuzzy with state, EMA 0.3, alarm",0.8951,0.6128,0.4994,0.7203,0.0697,0.021,0.132
+"Fuzzy with state, EMA 0.5, alarm",0.8818,0.6218,0.5092,0.7246,0.0809,0.0299,0.149
+"Average, static",0.8842,0.4795,0.3872,0.5668,0.061,0.0256,0.1076
+Average + EMA 0.3,0.9112,0.5654,0.4453,0.6784,0.0535,0.0165,0.1004
+Average + EMA 0.5,0.9034,0.5756,0.4594,0.6841,0.0598,0.022,0.1076

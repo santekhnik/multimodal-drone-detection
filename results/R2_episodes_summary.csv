@@ -1,0 +1,15 @@
+method,detected,cyc,in35,frac,FA_before,FA_frac,clear
+Fuzzy state,1.0,2.0,0.85,0.7014,0.4,0.1228,0.0
+Average fixed 0.5 state,0.9833,2.0,0.8417,0.5581,0.4833,0.0978,0.0
+Average (w=0.5) state,0.9833,1.0,0.8417,0.6633,0.4833,0.1044,0.0
+Weighted average state,1.0,1.0,1.0,0.6503,0.7667,0.1539,0.0
+Logistic regression state,1.0,2.0,0.9583,0.6089,0.7083,0.1572,0.0
+Decision tree (depth 3) state,0.9583,2.0,0.75,0.4983,0.6167,0.1317,0.0
+Fuzzy state+EMA0.3,0.9667,3.0,0.7417,0.6458,0.175,0.1028,3.0
+Average fixed 0.5 state+EMA0.3,0.9583,4.0,0.725,0.5994,0.175,0.0828,1.0
+Average (w=0.5) state+EMA0.3,0.9583,4.0,0.725,0.6006,0.175,0.0817,1.0
+Weighted average state+EMA0.3,1.0,3.0,0.9417,0.7322,0.3,0.1628,2.0
+Logistic regression state+EMA0.3,1.0,3.0,0.9167,0.6806,0.35,0.1639,1.0
+Decision tree (depth 3) state+EMA0.3,0.9167,3.0,0.7,0.5853,0.2917,0.1206,1.0
+Average (w=0.5) + hysteresis,0.9833,1.5,0.8333,0.7217,0.1667,0.1128,0.0
+Logistic regression + hysteresis,1.0,1.5,0.8667,0.6281,0.675,0.1806,0.0

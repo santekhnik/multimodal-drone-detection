@@ -1,0 +1,12 @@
+comparison,estimate,ci_lo,ci_hi,significant
+FPR audio - fused static alarm,0.1461,0.0846,0.2193,True
+FPR audio - fused with state,0.1061,0.047,0.1768,True
+FPR audio - fused with state EMA0.3,0.1238,0.061,0.1975,True
+FPR video - fused static alarm,0.0432,0.0116,0.0894,True
+Recall fused with state - fused static,0.2417,0.1782,0.3107,True
+Recall fused with state - video,0.1934,0.0974,0.2946,True
+Precision fused with state EMA0.3 - audio,0.1385,0.065,0.2225,True
+"Recall at FPR 0.06: ('fz', None) - ('avg', 0.5)",-0.0479,-0.1854,0.0829,False
+"Recall at FPR 0.06: ('fz', 0.5) - ('avg', 0.5)",-0.0211,-0.1166,0.0833,False
+"Recall at FPR 0.087: ('fz', None) - ('avg', 0.5)",0.0163,-0.0927,0.0996,False
+"Recall at FPR 0.087: ('fz', 0.5) - ('avg', 0.5)",0.0324,-0.0775,0.0952,False
